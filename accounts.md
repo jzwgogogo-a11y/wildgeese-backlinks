@@ -1,6 +1,26 @@
 # 外链平台账号表
 
-> 2026-12-06 用户决定：账号密码明文放在这里（仓库为私有仓库）。新注册或改密码后马上更新，并提交到 git。
+> 2026-12-06 用户决定：账号和密码明文记在这里（本仓库为私有仓库）。新注册或改密码后马上更新并提交。下面的账号由 claude 按 Muse 整理稿初始化，**密码一栏由 Muse 从 Secure Vault 补齐**，用户名不清楚的也请补上。
 
-| 平台 | 登录网址 | 用户名/登录邮箱 | 密码 | 注册日期 | 绑定手机/邮箱 | 备注（二次验证等） |
+| 平台 | 登录网址 | 用户名/登录邮箱 | 密码 | 验证手机 | 注册日期 | 备注 |
 |---|---|---|---|---|---|---|
+| TradeWheel | https://www.tradewheel.com/ | sales@mail.wildgeeseworkwear.com（待核对） | | | 2026-12-06 | |
+| Exporters.sg | https://www.exporters.sg/ | 待补 | | | 2026-12-06 | |
+| EveryChina | https://www.everychina.com/ | 待补 | | | 2026-12-06 | |
+| Made-in-China | https://www.made-in-china.com/ | 待补 | | | 2026-12-06 | 主邮箱验证未完成 |
+| TradeIndia | https://www.tradeindia.com/ | info@wildgeeseworkwear.com | | | 2026-12-06 | |
+| ExportersIndia | https://www.exportersindia.com/ | info@wildgeeseworkwear.com | | | 2026-12-06 | |
+| N49 | https://www.n49.com/ | 待补 | | | 2026-12-06 | |
+| Tupalo | https://www.tupalo.net/ | 待补 | | | 2026-12-06 | |
+| TrueBusinessDirectory | 待补 | 待补 | | | 2026-12-06 | 列表号 16646 |
+| Apple Business | https://business.apple.com/ | 待补 | | | 2026-12-06 | 组织 ID 808542784381 |
+| Mappls | https://www.mappls.com/ | 待补 | | | 2026-12-06 | |
+| OpenStreetMap | https://www.openstreetmap.org/ | WILD GEESE | | | 2026-12-06 | |
+| WordPress.com | https://wordpress.com/ | 待补 | （不用密码） | | 2026-12-06 | 登录靠邮箱一次性链接，保存的密码被驳回 |
+| Medium | https://medium.com/ | @sales_7333 | | | 2026-12-06 | |
+| Vimeo | https://vimeo.com/ | wildgeese | | | 2026-12-06 | 邮箱验证进行中 |
+| Disqus | https://disqus.com/ | wildgeesechina | | | 2026-12-06 | |
+| about.me | https://about.me/ | wildgeeseworkwear | | | 2026-12-06 | |
+| Gravatar | https://gravatar.com/ | 待补 | | | 2026-12-06 | |
+| DHgate | https://www.dhgate.com/ | wildgeeseworkwear | | | 2026-12-06 | 已跳过；同时开了 Feilaihui 账户 |
+| SlideShare | https://www.slideshare.net/ | 待补（用户名无记录） | | | 2026-12-06 | 邮箱未验证 |
