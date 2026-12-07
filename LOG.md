@@ -10,5 +10,6 @@
 - 2026-12-07 | muse | Made-in-China 公司名改全称重提交审核，产品补到 6 个（2 通过、4 待审核） | 已完成 |
 - 2026-12-07 | muse | ECVV 注册未开始：官网证书过期，两个浏览器都打不开 | 卡住 |
 - 2026-12-07 | muse | Global Sources 免费注册完成，公司资料审核通过上线，产品 Classic Hi-Vis Safety Vest 审核中 | 已完成 |
+- 2026-12-07 | muse | Made-in-China 复查：Business Type 本就是 Manufacturer 无需改；官网栏后台有填但公开页不显示（平台不渲染，改不了） | 已完成 |
 - 2026-12-07 | muse | TradeWheel 5 products added (6 total, all On-Display) | completed
 - 2026-12-07 | muse | Europages: free account verified, company listing blocked (no China in registration-country list); emailed customer care | waiting
