@@ -5,9 +5,9 @@
 | 平台 | 登录网址 | 用户名/登录邮箱 | 密码 | 验证手机 | 注册日期 | 备注 |
 |---|---|---|---|---|---|---|
 | TradeWheel | https://www.tradewheel.com/ | sales@mail.wildgeeseworkwear.com（待核对） | | | 2026-12-06 | |
-| Exporters.sg | https://www.exporters.sg/ | 待补 | | | 2026-12-06 | |
-| EveryChina | https://www.everychina.com/ | 待补 | | | 2026-12-06 | |
-| Made-in-China | https://www.made-in-china.com/ | 待补 | | | 2026-12-06 | 主邮箱验证未完成 |
+| Exporters.sg | https://www.exporters.sg/ | sales@mail.wildgeeseworkwear.com | | +86 15050511528 | 2026-12-06 | |
+| EveryChina | https://www.everychina.com/ | 19701200235（手机号即用户名） | | +86 19701200235 | 2026-12-06 | 供应商中心 uc.ecer.com；店铺 wd-6519856.doshop.com |
+| Made-in-China | https://www.made-in-china.com/ | sales@mail.wildgeeseworkwear.com（登录名 4950c782c05730e7） | | +86 15050511528 | 2026-12-06 | 主邮箱验证已完成（2026-12-07） |
 | TradeIndia | https://www.tradeindia.com/ | info@wildgeeseworkwear.com | | | 2026-12-06 | |
 | ExportersIndia | https://www.exportersindia.com/ | info@wildgeeseworkwear.com | | | 2026-12-06 | |
 | N49 | https://www.n49.com/ | 待补 | | | 2026-12-06 | |

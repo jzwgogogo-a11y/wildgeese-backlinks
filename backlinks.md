@@ -7,7 +7,7 @@
 | 2026-12-06 | TradeWheel | B2B 平台 | https://www.tradewheel.com/co/wild-geese-suqian-saidebao-technology-1894052/ | 待核对 | 免费 | 已上线 | 产品 Classic Hi-Vis Safety Vest 已批准 On-Display：https://www.tradewheel.com/p/classic-hi-vis-safety-vest-3042092/ |
 | 2026-12-06 | Exporters.sg | B2B 平台 | https://www.exporters.sg/member_profile.asp?co_id=662784 | 否 | 免费 Basic | 已上线 | Active，产品审核中；公开页不显示官网/简介（付费 Enhanced 才显示） |
 | 2026-12-06 | EveryChina | B2B 平台 | https://wd-6519856.doshop.com/ | 否 | 免费 | 已上线 | 店铺+产品已上线，公司介绍已换最新版，产品页全文显示；首页/About 免费模板不渲染，官网后台已保存但不显示（改模板待用户决定） |
-| 2026-12-06 | Made-in-China | B2B 平台 | https://www.made-in-china.com/showroom/4950c782c05730e7 | 是 | 免费 | 已上线 | 资料 52%，执照已上传，产品 Classic Hi-Vis Safety Vest 已发布、审核通过；showroom 已上线（2026-12-07 核实能打开）；主邮箱验证未完成、Virtual Office 滑块验证待用户处理；贸易信息留空 |
+| 2026-12-06 | Made-in-China | B2B 平台 | https://www.made-in-china.com/showroom/4950c782c05730e7 | 是 | 免费 | 已上线 | 资料 52%，执照已上传，产品 Classic Hi-Vis Safety Vest 已发布、审核通过；showroom 已上线（2026-12-07 核实能打开）；主邮箱验证已完成（2026-12-07）；Virtual Office 滑块验证待用户处理；贸易信息留空 |
 | 2026-12-06 | TradeIndia | B2B 平台 | （无） | 否 | 免费 | 审核中 | 产品 Classic Hi-Vis Safety Vest（product_id 10627392）Pending；Business Profile 39%；表单无网站栏，官网未填入；账号 info@ |
 | 2026-12-06 | ExportersIndia | B2B 平台 | （无） | 否 | 免费 | 审核中 | 3 个产品 Approval Pending；无印度 IEC，Business Details 页未保存；账号 info@ |
 | 2026-12-06 | N49 | 商业目录 | https://www.n49.com/biz/7554686/wild-geese-jiangsu-suqian-no-2-weiye-road-sucheng-district/ | 是 | 免费 | 已上线 | 官网、电话、地址齐全 |
