@@ -7,3 +7,4 @@
 - 2026-12-06 | claude | 发文标准改为按平台类型（文章/图片/视频/文档/问答/B2B 动态/资料页），新平台归类后照表发；backlinks.md 加发文平台清单 |
 - 2026-12-07 | muse | Made-in-China 产品审核通过、展厅上线，backlinks.md 状态改为已上线 | 已完成 |
 - 2026-12-07 | muse | Made-in-China 主邮箱验证完成；accounts.md 补齐 Exporters.sg、EveryChina、Made-in-China 的用户名/验证手机 | 已完成 |
+- 2026-12-07 | muse | TradeWheel 5 products added (6 total, all On-Display) | completed
