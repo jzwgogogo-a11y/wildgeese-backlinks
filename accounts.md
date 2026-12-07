@@ -4,6 +4,7 @@
 
 | 平台 | 登录网址 | 用户名/登录邮箱 | 密码 | 验证手机 | 注册日期 | 备注 |
 |---|---|---|---|---|---|---|
+| Global Sources | https://supplier.globalsources.com/login | sales@mail.wildgeeseworkwear.com | | +86 15050511528 | 2026-12-07 | 免费供应商账号，公司资料已审核通过在线展示；密码在 Secure Vault |
 | TradeWheel | https://www.tradewheel.com/ | sales@mail.wildgeeseworkwear.com（待核对） | | | 2026-12-06 | |
 | Exporters.sg | https://www.exporters.sg/ | sales@mail.wildgeeseworkwear.com | | +86 15050511528 | 2026-12-06 | |
 | EveryChina | https://www.everychina.com/ | 19701200235（手机号即用户名） | | +86 19701200235 | 2026-12-06 | 供应商中心 uc.ecer.com；店铺 wd-6519856.doshop.com |

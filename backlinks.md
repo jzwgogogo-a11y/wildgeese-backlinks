@@ -4,6 +4,7 @@
 
 | 日期 | 平台 | 类型 | 公开链接 | 官网链接显示 | 费用 | 状态 | 备注 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 | Global Sources | B2B 平台 | https://www.globalsources.com/suqian-saidebao/company-profile_6002100566595.htm | 是 | 免费 | 已上线 | 免费供应商账号已激活，公司资料已审核通过在线展示；产品 Classic Hi-Vis Safety Vest 已提交审核中（ID 1240506343），通过后自动上线；官网链接已放在 Contact Us 页；统一社会信用代码无栏位填，等代表核实；公司页 Brand 显示 NA（品牌已在产品上） |
 | 2026-12-07 | TradeWheel | B2B 平台 | https://www.tradewheel.com/co/wild-geese-suqian-saidebao-technology-1894052/ | 是 | 免费 | 已上线 | 6 个产品全部 On-Display：Classic Hi-Vis Safety Vest https://www.tradewheel.com/p/classic-hi-vis-safety-vest-3042092/ ；Economy Mesh Hi-Vis Vest https://www.tradewheel.com/p/economy-mesh-hi-vis-vest-3042234/ ；Two-Tone Insulated Bomber Jacket https://www.tradewheel.com/p/two-tone-insulated-bomber-jacket-3042235/ ；Hi-Vis Rain Jacket https://www.tradewheel.com/p/hi-vis-rain-jacket-3042236/ ；Hi-Vis Polo Shirt https://www.tradewheel.com/p/hi-vis-polo-shirt-3042237/ ；Two-Tone Work Jacket and Cargo Trousers https://www.tradewheel.com/p/two-tone-work-jacket-and-cargo-trousers-3042238/ |
 | 2026-12-06 | Exporters.sg | B2B 平台 | https://www.exporters.sg/member_profile.asp?co_id=662784 | 否 | 免费 Basic | 已上线 | Active，产品审核中；公开页不显示官网/简介（付费 Enhanced 才显示） |
 | 2026-12-06 | EveryChina | B2B 平台 | https://wd-6519856.doshop.com/ | 否 | 免费 | 已上线 | 店铺+产品已上线，公司介绍已换最新版，产品页全文显示；首页/About 免费模板不渲染，官网后台已保存但不显示（改模板待用户决定） |
