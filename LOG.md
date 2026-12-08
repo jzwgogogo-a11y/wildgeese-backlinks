@@ -14,3 +14,4 @@
 - 2026-12-07 | muse | 复查三站审核状态：Global Sources 产品已上线、Made-in-China 公司信息+6 产品全通过、Exporters.sg 产品已上线 | 已完成 |
 - 2026-12-07 | muse | TradeWheel 5 products added (6 total, all On-Display) | completed
 - 2026-12-07 | muse | Europages: free account verified, company listing blocked (no China in registration-country list); emailed customer care | waiting
+- 2026-12-08 | muse | 补记 2026-12-07 各站状态：Quora/Tumblr/TradeKey/Kompass/HKTDC/ThomasNet/EC21/TradeFord/GlobalMarket/Fibre2Fashion/ExportHub 新行；TradeIndia 41%、ExportersIndia 1 款通过+公司页上线、Apple Business 被拒、Mappls 官网未显示、Tupalo 打不开、Yelp 卡住、EveryChina 传图卡住；发文清单加 Tumblr/Quora；发文记录补 WordPress 2 篇+Quora 3 个回答+Tumblr 2 篇 | 已完成 |
