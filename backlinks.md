@@ -19,7 +19,7 @@
 | 2026-12-06 | OpenStreetMap | 地图 | https://www.openstreetmap.org/node/14457277338 | 是 | 免费 | 已上线 | 用户页 https://www.openstreetmap.org/user/WILD%20GEESE ；简介最新版，官网、电话、地址齐全 |
 | 2026-12-06 | WordPress.com | 内容平台 | https://wildgeese8.wordpress.com/ | 是 | 免费 | 已上线 | 已换最新版介绍；官网在首页、About、Contact 和副标题都有；登录靠邮箱一次性链接，保存的密码被驳回、别再用 |
 | 2026-12-06 | Medium | 内容平台 | https://medium.com/@sales_7333 | 是 | 免费 | 已上线 | About 页有完整简介、官网、联系方式 |
-| 2026-12-06 | Vimeo | 内容平台 | https://vimeo.com/wildgeese | 是 | 免费 | 已上线 | About 里官网可点；邮箱仍未验证（2026-12-09 核查），已在设置里点了重发验证和重发欢迎邮件，新验证邮件已发到 sales@，需用户在 Gmail 里点 Complete your registration 链接才算验证完；主页正常公开 |
+| 2026-12-06 | Vimeo | 内容平台 | https://vimeo.com/wildgeese | 是 | 免费 | 已上线 | About 里官网可点；邮箱验证已通过（2026-12-09 点了 12:56 重发邮件里的 Verify 按钮，跳转地址带 verified=1，设置里已无重发提示）；主页正常公开 |
 | 2026-12-06 | Disqus | 资料站 | https://disqus.com/by/wildgeesechina/ | 是 | 免费 | 已上线 | 新账号，邮箱+登录已验证，简介最新版截到 200 字；About 页有官网链接 |
 | 2026-12-06 | about.me | 资料站 | https://about.me/wildgeeseworkwear | 是 | 免费 | 已上线 | “Visit my company website”按钮链到官网 |
 | 2026-12-06 | Gravatar | 资料站 | https://gravatar.com/crafty45660fe458 | 是 | 免费 | 已上线 | 头像 logo，Links 指向官网 |
@@ -53,7 +53,21 @@
 | 2026-12-09 | Reddit | 问答平台 | https://www.reddit.com/user/wildgeeseworkwear/ | 是 | 免费 | 已上线 | 免费账号 u/wildgeeseworkwear，登录已验证；资料页 Social links 有官网链接；简介 200 字截断（后半段认证、车间被截掉，没改写）；0 帖子，1 karma；只建账号，先不发帖 |
 | 2026-12-09 | Issuu | 内容平台 | https://issuu.com/wildgeeseworkwear | 是 | 免费 Basic | 已上线 | 免费 Basic 账号，登录已验证；主页显示名 WILD GEESE、官网链接、城市 Suqian、中国、公司全称、最新版公司介绍全文；0 刊物，0 粉丝；设置里没有街道地址、邮编、电话、联系人字段，没地方填；付费 Unlimited 试用已跳过；还没发文档 |
 | 2026-12-09 | Flickr | 内容平台 | https://www.flickr.com/people/205283910@N08/ | 是 | 免费 | 已上线 | 免费账号，邮箱已验证，登录已验证；用户名 WildGeeseWorkwear（WILD GEESE 和 WILDGEESE 都被占），显示名 WILD Geese；About 页 Website 栏有可点官网链接；地点 Suqian, Jiangsu, China、邮箱、最新版公司介绍原文已填；0 粉丝，没发图；用户已同意加进发文清单（每周 10 张） |
+| 2026-12-09 | Crunchbase | 资料站 | https://www.crunchbase.com/organization/suqian-saidebao-technology-co-ltd | 是 | 免费 | 已上线 | 免费账号，邮箱已验证，登录已验证；公司页顶部直接显示可点击的 wildgeeseworkwear.com/；Also Known As WILD GEESE，Active，For-profit，Founded 2008，Suqian, Jiangsu, China，员工 101-250，行业 Manufacturing；电话 +86 18552709488、邮箱 sales@ 都显示；Key People Ziwen Jiang：Sales Manager；介绍原文完整在 About the Company 里，顶部 Description 栏限 140 字符、只从末尾截断；总部地址完整提交了，公开页只显示城市级别；注册时按要求连了已登录的 Google 账号 jswildgeese@gmail.com，只为开启贡献权限；产品名称/价格/MOQ、年营业额、注册手机号、统一信用代码没有对应字段，没编 |
+| 2026-12-09 | 500px | 内容平台 | https://500px.com/p/wildgeeseworkwear | 是 | 免费 | 已上线 | 免费账号，邮箱已验证，登录已验证；用户名 wildgeeseworkwear、国家 China、城市 Suqian；简介原文完整保存（382 字，没截断）；个人网站填了 https://wildgeeseworkwear.com/ 并取消了“仅自己可见”；公开主页能打开，显示 WILD GEESE、Suqian, China、完整简介；网站链接已保存在设置里，公开主页上只显示外部链接图标、没显示网址文字，点进去跳转还没验证；作品 0 张，没发图；用户已同意加进发文清单（每周 10 张） |
+| 2026-12-09 | WLW | B2B 平台 | （无） | 否 | 免费 | 做不了 | 账号 sales@ 已注册过（登录已验证），免费公司资料表必填“Country of company registration”，只给德国、奥地利、瑞士三个选项，没有中国，还要填 VAT 号，只收德奥瑞注册的公司；没选、没提交，没花钱 |
+| 2026-12-09 | eWorldTrade | B2B 平台 | （无） | 否 | 未确认（未进站） | 做不了 | 网站被查封了，首页显示 “THIS DOMAIN HAS BEEN SEIZED”，美国国土安全调查局按法院令状查封了这个域名，两个浏览器都一样，没有任何注册页面；什么都没提交，没花钱 |
+| 2026-12-09 | Apparel Search | 行业目录 | （无） | 否 | 付费 $35 | 做不了 | 公司提交表要收 $35 一家，没付也没提交；免费例外只给美国本土服装厂、服装学校、政府机构，我们是中国工厂，不符合；另一条路是官网互链换免单，要先发邮件谈、对方说了算，还要在官网挂他们的链接，没授权，没走 |
+| 2026-12-09 | MFG.com | B2B 平台 | （无） | 否 | 免费 | 做不了 | 注册表填好了，但页面写着 “MFG does not service the textile, jewelry, or clothing industry”，不接纺织服装类供应商；没设密码，没提交，没花钱 |
+| 2026-12-09 | IQS Directory | 工业目录 | （无） | 否 | 免费 | 做不了 | 唯一的提交入口是联系表，表上只有付费服务可选，没有单独的免费列表入口；把付费项全取消、注明只要免费基础列表，提交两次都报网站服务器错误，表发不出去；没付钱，没建账号 |
+| 2026-12-09 | MacRAE's Blue Book | 工业目录 | （无） | 否 | 免费 | 审核中 | 免费列表已提交，等审核，还没上线；走“Get Listed for Free!”→国际表，中国地址、全名、官网、蒋子文、+86 18552709488、最新版介绍原文、反光背心产品线都填了，提交到感谢页，没给确认号；站内搜查不到，邮箱也没收到确认；FAQ 写“只收位于北美的公司”，审核时可能被拒，等邮件回 sales@、过一两天再查 |
+| 2026-12-09 | Bizcommunity | 商业目录 | https://www.bizcommunity.com/Company/SuqianSaidebaoTechnology | 否 | 免费 | 审核中 | 免费公司资料已提交，等审核，还没上线；MyBiz 账号新建好了，邮箱已验证，登录已验证一次；后台显示 Company “Suqian Saidebao Technology”、Package: Free、Status: “Awaiting approval from support”；公开页现在打开还是“页面已移除”，等审核通过才上线；官网链接已填在 Web address 栏里；表单要求公司名不带 Co., Ltd.，所以列表名是“Suqian Saidebao Technology”；简介限 50 词，最新版介绍按规矩从末尾截断；logo 没地方传，成功页说可以通过 Edit listing 补 |
+| 2026-12-09 | Alignable | 商业目录 | （无） | 否 | 免费 | 做不了 | 强制验证美国手机号：电话框固定 +1，没有国家代码选择，+86 输进去被截成无效号码，收不到验证码，没提交；另一条路“手动验证”要美国州务卿注册、美国 EIN 或 NMLS 号，我们是中国公司，都没有；没编美国号码，没花钱 |
+| 2026-12-09 | Dailymotion | 内容平台 | （无） | 否 | 免费 | 卡住 | 注册走到第 3 步选用户名 wildgeeseworkwear，点注册后 Cloudflare 人机验证一直失败，换浏览器重填也一样，用户自己接手点了一次也没过；账号没建出来，没花钱 |
+| 2026-12-09 | LiveJournal | 内容平台 | （无） | 否 | 免费 | 卡住 | 网站打不开，提示“找不到 DNS 地址”，换浏览器也一样，example.com 能正常打开，是这个域名在这边网络解析不到；注册表单都没加载到，没建账号 |
+| 2026-12-09 | Foursquare | 商业目录 | （无） | 否 | 免费 | 进行中 | C 会话 2026-12-09 注册中，到了设密码那步：浏览器拿不到安全卡里设的密码，等用户接手在密码框里手动输一次 |
 | 2026-12-09 | DirectIndustry | B2B 平台 | （无） | 否 | 免费 | 等回复 | 没有自助注册供应商账号的入口，唯一办法是填 Exhibit with us 申请表；申请表已提交，网站回 Thank you，表里写了公司全名、蒋子文、两个电话、中国地址、官网、产品和最新版介绍原文；没花钱，没设密码；等销售团队回邮件给确认信和公开公司页链接/账号入口；如果对方回的是付费方案，不接，等用户定 |
+| 2026-12-09 | DeviantArt | 内容平台 | （无） | 否 | 免费 | 进行中 | E 会话 2026-12-09 注册中，到了设密码那步，等用户填密码卡 |
 | 2026-12-09 | B2BHint | B2B 平台 | （无） | 否 | 免费 | 进行中 | C 会话 2026-12-09 注册中，已到设密码那步 |
 | 2026-12-09 | Crunchbase | 资料站 | （无） | 否 | 免费 | 进行中 | D 会话 2026-12-09 注册中，已到设密码那步 |
 | 2026-12-09 | 中国制造交易网 | B2B 平台 | （无） | 否 | 免费 | 店铺被拒 | 账号已建成（登录名 15050511528，邮箱已验证改成 sales@）；店铺没通过审核：营业执照经营范围包含本站不推广产品，公开店铺页 404，同一张执照再交还会驳回；资料表里没有官网栏，简介里也不让放链接，官网链接没放；登录验证还差一步图片验证码，等用户点 |
@@ -77,7 +91,8 @@
 | Tumblr | 文章平台 | 每周 2 篇 | 2026-12-07 | 用户 2026-12-09 要求多发，本周第 3、4 篇在发 |
 | Quora | 问答平台 | 每周 3 个回答 | 2026-12-07 | |
 | Pinterest | 图片平台 | 每周 10 张 | 2026-12-08 | 用户 2026-12-08 同意加进清单；本周 10 张已发满 |
-| Flickr | 图片平台 | 每周 10 张 | 2026-12-09 | 用户 2026-12-09 同意加进清单 |
+| Flickr | 图片平台 | 每周 10 张 | 2026-12-09 | 用户 2026-12-09 同意加进清单；今天 4 张已上传（WebP 被拒、换 JPG 重传），但传完浏览器被登出、Cloudflare 验证过不去，公开链接还没拿到，明天用户接手登录核对 |
+| 500px | 图片平台 | 每周 10 张 | 2026-12-09 | 用户 2026-12-09 同意加进清单 |
 | Vimeo | 视频平台 | 有新视频就发 | 2026-12-07 | |
 
 ## 发文记录
