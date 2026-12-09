@@ -21,3 +21,4 @@
 - 2026-12-08 | muse | 补记 2026-12-07 各站状态：Quora/Tumblr/TradeKey/Kompass/HKTDC/ThomasNet/EC21/TradeFord/GlobalMarket/Fibre2Fashion/ExportHub 新行；TradeIndia 41%、ExportersIndia 1 款通过+公司页上线、Apple Business 被拒、Mappls 官网未显示、Tupalo 打不开、Yelp 卡住、EveryChina 传图卡住；发文清单加 Tumblr/Quora；发文记录补 WordPress 2 篇+Quora 3 个回答+Tumblr 2 篇 | 已完成 |
 - 2026-12-08 | muse | Bing Places: Microsoft account creation blocked at name step in two browsers, no account, skipped | skipped
 - 2026-12-09 | muse | TradeIndia recheck: Classic Hi-Vis Safety Vest (10627392) still Pending, Business Profile 41%, no public link | pending review
+- 2026-12-09 | muse | ExportersIndia recheck: all 3 products Approved (was 0), company page live, but all flagged Edit Required (no photo/price/description) | live
