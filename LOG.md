@@ -28,5 +28,6 @@
 - 2026-12-09 | muse | Made-in-China 复查：19 款全部展示中（WG-J07/J01/R02 已通过，SNS 19/20），缺连体服 WG-P10 | 已完成 |
 - 2026-12-09 | muse | Made-in-China 连体服 WG-P10 加上，满 20/20（19 展示中、1 待审核），SNS 19/20 待通过即解锁 | 已完成 |
 - 2026-12-09 | muse | 中国制造交易网：免费账号已建、邮箱已验证，但营业执照审核被拒（经营范围含不推广产品），店铺 404；登录验证待验证码 | rejected
+- 2026-12-09 | muse | 补记新平台和发文：Pinterest/Manta/Reddit/Issuu/Flickr/DirectIndustry/B2BHint/Crunchbase/中国制造交易网/Superpages/Yellow Pages 新行；TradeKey 6/10 全部已批准但 5 个产品页打不开、Fibre2Fashion 先放下、Vimeo 仍未验证、Tupalo 已恢复、Fyple/Yelp 仍卡；发文清单加 Pinterest/Flickr；发文记录补 Medium 第 2-4 篇、WordPress 第 3 篇、Pinterest 10 张 | 已完成 |
 
 - 2026-12-10 | agy | 新增 `ARTICLE_RULES.md`（外链与专栏文章发文规则，不含排期；同步最新认证红线、8 语用词、图表配图规范及 9 品类 + 73 新单品 URL），并在 `README.md` 文件表补充索引
