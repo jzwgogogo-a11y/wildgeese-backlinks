@@ -48,3 +48,4 @@
 - 2026-12-11 | muse | Made-in-China 复查：连体服 WG-P10 审核通过，20 款全部展示中，SNS 入口已开但未绑定账号，暂无法分享；周报已写进 LOG.md | 已完成 |
 - 2026-12-11 | muse | EC21：免费账号已建、公司信息已提交待审核；产品发布需付费 Premium，未加；登录已验证一次，重登待用户过 reCAPTCHA | pending-review
 - 2026-12-11 | muse | EC21：登录验证通过，账号正常，公开主页待审核（完整度 37%）；产品需付费 Premium，未加 | pending-review
+- 2026-12-11 | muse | TradeIndia recheck: Classic Hi-Vis Safety Vest still Pending, Business Profile 41%, User Profile 80%, enquiries 0, no public link | pending-review
