@@ -49,3 +49,4 @@
 - 2026-12-11 | muse | EC21：免费账号已建、公司信息已提交待审核；产品发布需付费 Premium，未加；登录已验证一次，重登待用户过 reCAPTCHA | pending-review
 - 2026-12-11 | muse | EC21：登录验证通过，账号正常，公开主页待审核（完整度 37%）；产品需付费 Premium，未加 | pending-review
 - 2026-12-11 | muse | TradeIndia recheck: Classic Hi-Vis Safety Vest still Pending, Business Profile 41%, User Profile 80%, enquiries 0, no public link | pending-review
+- 2026-12-11 | muse | ExportersIndia 补全 3 款产品（图、价、描述）：Hi-Vis Vest 55% Approved、Classic 85% 待重审、Reflective 55% Approved；2 款公开大图待 CDN 同步，官网链接被平台去掉 | 已完成 |
