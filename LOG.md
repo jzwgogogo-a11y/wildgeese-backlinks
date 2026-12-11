@@ -32,3 +32,17 @@
 - 2026-12-09 | muse | 补记新平台行：Crunchbase/500px/WLW/eWorldTrade/Apparel Search/MFG/IQS/MacRAE/Bizcommunity/Alignable/Dailymotion/LiveJournal/Foursquare/DeviantArt；Vimeo 邮箱验证通过；发文清单加 500px，Flickr 4 张上传未核对备注 | 已完成 |
 
 - 2026-12-10 | agy | 新增 `ARTICLE_RULES.md`（外链与专栏文章发文规则，不含排期；同步最新认证红线、8 语用词、图表配图规范及 9 品类 + 73 新单品 URL），并在 `README.md` 文件表补充索引
+
+## 周报 2026-12-07 ~ 2026-12-11
+
+本周新注册/新上线：RangeMe 免费供应商账号品牌页上线（官网链接可点，产品因需填美元 MSRP 未发布，草稿）；Google Sites 公司站发布 https://sites.google.com/view/wild-geese；Trustpilot 认领上线 https://www.trustpilot.com/review/wildgeeseworkwear.com，0 评价；SmartCustomer 上线并认领 https://www.smartcustomer.com/reviews/wildgeeseworkwear.com（电话验证卡住，资料未填完）；Manta 上线并认领 https://www.manta.com/c/m1h83jt/suqian-saidebao-technology-co-ltd；Crunchbase 上线 https://www.crunchbase.com/organization/suqian-saidebao-technology-co-ltd；Foursquare 上线 https://business.foursquare.com/places/6b194dd0edd655140f2e7c10；500px 账号建好 https://500px.com/p/wildgeeseworkwear；Flickr 账号建好，4 张已传未核对；DeviantArt 账号建好，0 图；Issuu 账号建好，0 刊物；Alibaba.com 免费账号建好，供应商功能全付费，做不了；MacRAE's Blue Book 免费列表已提交，等审核；Bizcommunity 免费资料已提交，等审核；Weebly 进行中，等短信验证码；Wix 进行中，等用户连账号；Substack 注册失败，等用户 Safari 注册。
+
+本周发文（按 ARTICLE_RULES.md 新规则）：Medium 6 篇齐了；WordPress 6 篇齐了；Tumblr 6 篇齐了；500px 10 张齐了，全部审核中；Pinterest 10 张齐了；Quora 3 个回答（12 月 7 日）。
+
+做满/完成：Made-in-China 20 款产品（19 展示中，1 待审核）；ExportersIndia 3 款全部 Approved；TradeKey 6 款全部 Approved（5 个产品页仍打不开）；TradeWheel、Global Sources、Exporters.sg、EveryChina 公司页及产品已上线。
+
+未完成及原因：TradeIndia 产品仍 Pending，资料 41%，未发催审信；TrueBusinessDirectory 审核队列中；Europages 客服无回信；DirectIndustry 等销售团队邮件；TradeKey 5 个产品页 Invalid access, denied，等用户决定是否联系客服；B2BHint 密码卡可能过期，等用户填新卡；Chamber of Commerce 等用户点 reCAPTCHA 提交；china.cn 等用户输图片验证码；Weebly 等用户发短信验证码；Wix 等用户连账号；Flickr 4 张图等用户登录核对；Substack 注册失败，等用户 Safari 注册；Issuu、DeviantArt 是否加入发文清单等用户答复；Apple Business 被拒，是否申诉等用户答复；RangeMe 产品发布需真实 MSRP，等用户给价。
+
+下周计划：继续新平台注册（目录、黄页、B2B、建站）；新一周发文 Medium、WordPress、Tumblr 各 2 篇起，500px 10 张，Quora 3 个回答；跟进审核中的平台（TradeIndia、TrueBusinessDirectory、Europages、MacRAE's、Bizcommunity、DirectIndustry）；补齐待用户处理的事项。
+
+- 2026-12-11 | muse | Made-in-China 复查：连体服 WG-P10 审核通过，20 款全部展示中，SNS 入口已开但未绑定账号，暂无法分享；周报已写进 LOG.md | 已完成 |
