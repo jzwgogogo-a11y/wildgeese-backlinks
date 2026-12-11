@@ -46,3 +46,4 @@
 下周计划：继续新平台注册（目录、黄页、B2B、建站）；新一周发文 Medium、WordPress、Tumblr 各 2 篇起，500px 10 张，Quora 3 个回答；跟进审核中的平台（TradeIndia、TrueBusinessDirectory、Europages、MacRAE's、Bizcommunity、DirectIndustry）；补齐待用户处理的事项。
 
 - 2026-12-11 | muse | Made-in-China 复查：连体服 WG-P10 审核通过，20 款全部展示中，SNS 入口已开但未绑定账号，暂无法分享；周报已写进 LOG.md | 已完成 |
+- 2026-12-11 | muse | EC21：免费账号已建、公司信息已提交待审核；产品发布需付费 Premium，未加；登录已验证一次，重登待用户过 reCAPTCHA | pending-review

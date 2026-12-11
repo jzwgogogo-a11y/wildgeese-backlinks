@@ -121,3 +121,4 @@
 | 2026-12-09 | Pinterest | Hi-Vis Polo Shirt | https://www.pinterest.com/pin/274367802296318686/ | https://wildgeeseworkwear.com/hi-vis-polo-shirt |
 | 2026-12-09 | Pinterest | Hi-Vis T-Shirt | https://www.pinterest.com/pin/274367802296318764/ | https://wildgeeseworkwear.com/hi-vis-t-shirt |
 | 2026-12-09 | 中国制造交易网 (cn.china.cn / 供应商网 my.gys.cn) | B2B 平台 | https://qizhihaotian2006.gys.cn/ | 否 | 免费 | 已拒绝 | 账号已建（登录名 15050511528，邮箱 sales@ 已验证）；营业执照审核被拒，理由“经营范围包含本站不推广产品”，店铺页 404；资料无官网字段、简介禁 URL，官网链接放不上去；登录验证待用户输图片验证码 |
+| 2026-12-11 | EC21 (ec21.com) | B2B 平台 | https://wildgeeseworkwear.en.ec21.com/ | 否 | 免费 | 待审核 | 免费账号已建（会员 wildgeeseworkwear，sales@），公司信息已提交，24 小时内审核；公开主页暂未上线；产品发布需付费 Premium（2025 年 4 月起），未付款、未上架；登录已验证一次，退出重登待用户过 reCAPTCHA；另登录中途曾见‘blocked due to display Prohibited Products’提示，待登录后核查 |
