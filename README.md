@@ -25,7 +25,7 @@
 - 公开电话（简介/列表里留）：+86 18552709488
 - 注册/短信验证手机号：+86 15050511528（2026-12-06 15:47 起，代替 +86 19701200235；已注册完的站不改）
 - 员工 150 人；年营业额 1800 万人民币（约 2508 Lakh INR）
-- 主打产品：反光背心、马甲；首个产品统一用 Classic Hi-Vis Safety Vest，MOQ 100 件，价格面议
+- 主打产品：反光背心、马甲；首个产品统一用 Classic Hi-Vis Safety Vest，MOQ 200 件（2026-12-14 用户定 200，原写 100），价格面议
 - 美国备用地址：600 Congress Ave, Suite 1400, Austin, TX 78701, United States
 - 英国地址（有英国业务时用）：One Canada Square, Canary Wharf, London, Greater London, E14 5AB, United Kingdom
 - 公开邮箱：info@wildgeeseworkwear.com；工作时间：每周 7 天 9:00–18:00
