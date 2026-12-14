@@ -19,9 +19,15 @@
 | OpenStreetMap | https://www.openstreetmap.org/ | WILD GEESE | | | 2026-12-06 | |
 | WordPress.com | https://wordpress.com/ | 待补 | （不用密码） | | 2026-12-06 | 登录靠邮箱一次性链接，保存的密码被驳回 |
 | Medium | https://medium.com/ | @sales_7333 | | | 2026-12-06 | |
-| Vimeo | https://vimeo.com/ | wildgeese | | | 2026-12-06 | 邮箱验证进行中 |
+| Vimeo | https://vimeo.com/ | wildgeese | | | 2026-12-06 | 邮箱验证已通过（2026-12-09）；密码在 Secure Vault |
 | Disqus | https://disqus.com/ | wildgeesechina | | | 2026-12-06 | |
 | about.me | https://about.me/ | wildgeeseworkwear | | | 2026-12-06 | |
 | Gravatar | https://gravatar.com/ | 待补 | | | 2026-12-06 | |
 | DHgate | https://www.dhgate.com/ | wildgeeseworkwear | | | 2026-12-06 | 已跳过；同时开了 Feilaihui 账户 |
 | SlideShare | https://www.slideshare.net/ | 待补（用户名无记录） | | | 2026-12-06 | 邮箱未验证 |
+| EC21 | https://www.ec21.com/ | wildgeeseworkwear（sales@mail.wildgeeseworkwear.com） | | | 2026-12-11 | Free Member，公开主页 https://wildgeeseworkwear.en.ec21.com/ 已上线，未认证，0 产品；密码在 Secure Vault |
+| Quora | https://www.quora.com/ | Ziwen Jiang（sales@mail.wildgeeseworkwear.com） | | | 2026-12-07 | 密码在 Secure Vault |
+| Tumblr | https://www.tumblr.com/ | @wildgeeseworkwear（sales@mail.wildgeeseworkwear.com） | | | 2026-12-07 | 密码在 Secure Vault |
+| Pinterest | https://www.pinterest.com/ | wildgeese0490 | | | 2026-12-08 | 密码 2026-12-08 被 Pinterest 以可疑活动重置过，用户已重设并验证；密码在 Secure Vault |
+| 500px | https://500px.com/ | wildgeeseworkwear | | | 2026-12-09 | 密码在 Secure Vault |
+| Carrd | https://carrd.co/ | sales@mail.wildgeeseworkwear.com | | | 已有账号 | 2026-12-13 提交密码重置，重置邮件还没到 sales@ 邮箱，未建站 |

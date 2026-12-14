@@ -50,3 +50,6 @@
 - 2026-12-11 | muse | EC21：登录验证通过，账号正常，公开主页待审核（完整度 37%）；产品需付费 Premium，未加 | pending-review
 - 2026-12-11 | muse | TradeIndia recheck: Classic Hi-Vis Safety Vest still Pending, Business Profile 41%, User Profile 80%, enquiries 0, no public link | pending-review
 - 2026-12-11 | muse | ExportersIndia 补全 3 款产品（图、价、描述）：Hi-Vis Vest 55% Approved、Classic 85% 待重审、Reflective 55% Approved；2 款公开大图待 CDN 同步，官网链接被平台去掉 | 已完成 |
+- 2026-12-13 | muse | 发文：Medium 第 9–13 篇、WordPress 第 9–57 篇、Tumblr 第 9–22 篇已发布；Quora 79 个回答；500px 新一周 10/10、Pinterest 新一周 10/10；Medium 第 14 篇草稿撞每日上限未发布，Tumblr 第 23、24 篇登录/上传超时未发布 | 已完成
+- 2026-12-14 | muse | WordPress 第 58、59 篇图片上传通道恢复后已发布；Quora 再答 15 个，装载机那题卡 Cloudflare 人机验证未答；平台复查：EC21 公开主页已上线（Free Member，未认证，0 产品，没付 Premium）、ExportersIndia Classic 还在 Updated Approval Pending 大图不显示/Hi-Vis 大图已显示/Reflective MOQ 已刷新 100、Bizcommunity 还在 Awaiting approval（最后更新 12-09）、MacRAE's 无列表、TrueBusinessDirectory 16646 还没上线（最新 ID 16717）、TradeIndia 产品 10627392 还在 Pending 资料 41%、Europages 客服没回信、DirectIndustry 只有自动收件确认没方案、Carrd 重置邮件还没到 sales@ 邮箱未建站 | 已完成
+- 2026-12-14 | muse | 台账全面对账补记并推送：backlinks.md 补 12-13/12-14 发文记录（Medium 5、WordPress 51、Tumblr 14、Quora 94、500px 10、Pinterest 10）和 12-14 平台状态，合并重复行（EC21/Crunchbase/中国制造交易网各留一行），发文平台清单备注更新到最新篇数；accounts.md 补 EC21/Quora/Tumblr/Pinterest/500px/Carrd 账号（密码在 Secure Vault，表里留空）；12-12 至 12-14 无新注册账号、无改密码 | 已完成
