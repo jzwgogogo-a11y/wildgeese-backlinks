@@ -19,7 +19,7 @@
 | OpenStreetMap | https://www.openstreetmap.org/ | WILD GEESE | | | 2026-12-06 | |
 | WordPress.com | https://wordpress.com/ | 待补 | （不用密码） | | 2026-12-06 | 登录靠邮箱一次性链接，保存的密码被驳回 |
 | Medium | https://medium.com/ | @sales_7333 | | | 2026-12-06 | |
-| Vimeo | https://vimeo.com/ | wildgeese | | | 2026-12-06 | 邮箱验证已通过（2026-12-09）；密码在 Secure Vault |
+| Vimeo | https://vimeo.com/ | wildgeeseworkwear（旧名 wildgeese，地址已变） | | | 2026-12-06 | 邮箱验证已通过（2026-12-09）；密码在 Secure Vault |
 | Disqus | https://disqus.com/ | wildgeesechina | | | 2026-12-06 | |
 | about.me | https://about.me/ | wildgeeseworkwear | | | 2026-12-06 | |
 | Gravatar | https://gravatar.com/ | 待补 | | | 2026-12-06 | |

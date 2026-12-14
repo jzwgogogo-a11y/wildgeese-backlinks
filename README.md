@@ -30,9 +30,10 @@
 - 英国地址（有英国业务时用）：One Canada Square, Canary Wharf, London, Greater London, E14 5AB, United Kingdom
 - 公开邮箱：info@wildgeeseworkwear.com；工作时间：每周 7 天 9:00–18:00
 
-### 统一公司介绍（2026-12-06 19:13 版，一字不改；字数不够从后往前截，不改写）
-> Hi-Vis Workwear & Reflective Vest Manufacturer
-> We are a high-visibility clothing manufacturer accepting custom-made orders with a low MOQ starting around 100 pcs. Certified to EN ISO 20471, EN 343, ANSI/ISEA 107–2015, and AS/NZS 1906, our 2,600 sqm workshop is equipped with 120 experienced workers, advanced production machinery, technical engineers, and a dedicated export team.
+### 统一公司介绍（2026-12-14 版，用户定版，一字不改；字数不够从后往前截，不改写）
+> Founded in 2008, WILD GEESE specializes in hi-vis and flame-resistant workwear. OEM/ODM customization for distributors and brands, 200pcs per style.
+
+（2026-12-06 19:13 版“Hi-Vis Workwear & Reflective Vest Manufacturer…”已于 2026-12-14 作废，不要再用。）
 
 ## 3. 注册邮箱
 - 新注册统一用 sales@mail.wildgeeseworkwear.com，验证码去 jswildgeese@gmail.com 查。
