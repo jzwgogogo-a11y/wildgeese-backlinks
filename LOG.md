@@ -57,3 +57,4 @@
 - 2026-12-14 | claude | README 6.2 加"分散发，不堆在一个平台"规则（用户要求）：各平台频率即上限，每天轮着发，同一平台一天最多 1 篇/条 | 已完成 |
 - 2026-12-15 | muse(B) | Global Sources 公司介绍换新版已提交（用户拖滑块登录），审核中，公开页暂旧版；今天注册新平台 go4WorldBusiness、ExportBureau、DIYTrade（免费、公开页显示官网链接，已核对） | 进行中
 - 2026-12-15 | muse | Go4WorldBusiness: free supplier account created, profile submitted for review, 1 product under review, membership not live yet | pending-review
+- 2026-12-15 | muse | Go4WorldBusiness duplicate: same account sales_V_4I as B; A completed profile + 1 product on it, duplicate ledger row removed/merged, A stops touching this account
