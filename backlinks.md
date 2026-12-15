@@ -74,6 +74,7 @@
 | 2026-12-11 | EC21 (ec21.com) | B2B 平台 | https://wildgeeseworkwear.en.ec21.com/ | 否 | 免费 | 已上线 | 2026-12-07 先被 Cloudflare 人机验证挡住没注册成；2026-12-11 免费账号建好（会员 wildgeeseworkwear，sales@），登录已验证，完整度 37%；2026-12-14 复查公开主页已上线，Free Member，未认证，0 产品；产品发布需付费 Premium（2025 年 4 月起），没付、没上架；‘blocked due to display Prohibited Products’提示经核查未复现，账号正常 |
 | 2026-12-14 | Carrd | 建站平台 | （无） | 否 | 免费 | 卡住 | 账号 sales@mail.wildgeeseworkwear.com 是已有账号（2026-12-11 建站时发现该邮箱已被注册）；2026-12-13 15:14 提交密码重置，重置邮件一直没到 sales@ 邮箱（2026-12-14 08:30 最后确认），未重复重置；登不进去，未建站、无公开链接；等邮件到了、用户点链接设新密码后再登录建站 |
 | 2026-12-14 | Alibaba.com | B2B 平台 | （无） | 否 | 免费 | 免费账号 | 免费账号 sales@，供应商功能全付费，做不了公开公司页；2026-12-14 个人资料页 About us 已填新版公司介绍（免费栏位），无公开链接 |
+| 2026-12-15 | ExportBureau | B2B 平台 | https://www.exportbureau.com/company_report.html?code=195759&name=wild_geese | 是 | 免费 | 已上线 | 2026-12-15 注册时发现已存在：站方显示 WILD GEESE 自 2026-12-01 已注册（此前台账无记录，疑似其他 agent 注册），重复提交被拒（website already exists）；公开页官网链接可点，电话 +86 18552709488，分类 Security（Fireproof/Safety Equipment），公司名只写 WILD GEESE，介绍为旧版、地址为简写；无账号密码，改资料走更新邮件流程（页面有 3 字母验证码，需用户填） |
 
 ## 原"待用户决定"的处理（2026-12-06 用户让 Muse 自己做决定，claude 给出默认做法）
 1. Google Business Profile：中国大陆公司无法开通（2026-12-01 已确认），跳过。Bing Places：用 sales@ 注册微软账号自己去试，不行就跳过。
