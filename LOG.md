@@ -55,3 +55,4 @@
 - 2026-12-14 | muse | 台账全面对账补记并推送：backlinks.md 补 12-13/12-14 发文记录（Medium 5、WordPress 51、Tumblr 14、Quora 94、500px 10、Pinterest 10）和 12-14 平台状态，合并重复行（EC21/Crunchbase/中国制造交易网各留一行），发文平台清单备注更新到最新篇数；accounts.md 补 EC21/Quora/Tumblr/Pinterest/500px/Carrd 账号（密码在 Secure Vault，表里留空）；12-12 至 12-14 无新注册账号、无改密码 | 已完成
 - 2026-12-14 | muse | 公司简介换新版（用户 2026-12-14 定版，旧版作废）：README 统一介绍换新版；Made-in-China 已换并提交等审核（公开页暂旧版，SNS 未动）、TradeWheel 已换公开页已显示、EveryChina 已换（后台+产品描述，产品页已显示）、Alibaba About us 已填新版；Global Sources 卡登录滑块验证等用户接手，公开页暂旧版；Issuu 产品目录已发布（10 页，主页 1 份刊物）记入台账；Vimeo 地址改 https://vimeo.com/wildgeeseworkwear | 进行中（等 Global Sources 滑块）
 - 2026-12-14 | claude | README 6.2 加"分散发，不堆在一个平台"规则（用户要求）：各平台频率即上限，每天轮着发，同一平台一天最多 1 篇/条 | 已完成 |
+- 2026-12-15 | muse(B) | Global Sources 公司介绍换新版已提交（用户拖滑块登录），审核中，公开页暂旧版；今天注册新平台 go4WorldBusiness、ExportBureau、DIYTrade（免费、公开页显示官网链接，已核对） | 进行中
