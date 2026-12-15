@@ -64,4 +64,4 @@
 - 2026-12-15 | muse | TradeBoss: registration form rejects selected China repeatedly, no account created | blocked
 - 2026-12-15 | muse | Bossgoo: free account + store live, 1 product pending review, website not publicly shown on free plan | pending-review
 - 2026-12-15 | muse | B2BPakistan: free listing requires reciprocal link on official site, premium USD 150/yr; skipped, no registration | skipped
-- 2026-12-15 | agy | 按官网最新改版同步 `ARTICLE_RULES.md` 与 `README.md`：更新为 7 大主品类 + 6 个 By Need 集合页 + 2 个阻燃面料页 + 2026 目录 PDF、MOQ 100→200、放宽认证边界（含 EN ISO 11612 / CSA Z96）、补齐 FR 阻燃词表、允许优先用官网实拍图，并明确外链发文必须优先选官网 `/Blog` 最新文章改写（越新越优先、禁自编 C 端偏题） | 已完成 |
+- 2026-12-15 | agy | 按官网最新改版同步并彻底整理 `README.md` 与 `ARTICLE_RULES.md`：消除多处频率/旧 URL/重复段落冲突，明确两份文件分工（README 管运营节奏、ARTICLE_RULES 管内容链接），加入跨现有及未来新平台的通用发文铁律（支持 Canonical 可直接同步原文，其余一律做 300–500 字零改动精华摘编并标明出处），同步 7 大主品类 + 6 个 By Need 集合页 + MOQ 200 + 放宽认证边界 | 已完成 |
