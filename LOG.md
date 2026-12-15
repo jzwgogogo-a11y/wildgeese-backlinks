@@ -63,3 +63,4 @@
 - 2026-12-15 | muse | XOOBAY (ex-BusyTrade): free account + shop under review, 1 product publicly listed with website link, placeholder price USD 0.01 | pending-review
 - 2026-12-15 | muse | TradeBoss: registration form rejects selected China repeatedly, no account created | blocked
 - 2026-12-15 | muse | Bossgoo: free account + store live, 1 product pending review, website not publicly shown on free plan | pending-review
+- 2026-12-15 | muse | B2BPakistan: free listing requires reciprocal link on official site, premium USD 150/yr; skipped, no registration | skipped
