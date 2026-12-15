@@ -65,3 +65,4 @@
 - 2026-12-15 | muse | Bossgoo: free account + store live, 1 product pending review, website not publicly shown on free plan | pending-review
 - 2026-12-15 | muse | B2BPakistan: free listing requires reciprocal link on official site, premium USD 150/yr; skipped, no registration | skipped
 - 2026-12-15 | agy | 按官网最新改版同步并彻底整理 `README.md` 与 `ARTICLE_RULES.md`：消除多处频率/旧 URL/重复段落冲突，明确两份文件分工（README 管运营节奏、ARTICLE_RULES 管内容链接），加入跨现有及未来新平台的通用发文铁律（支持 Canonical 可直接同步原文，其余一律做 300–500 字零改动精华摘编并标明出处），同步 7 大主品类 + 6 个 By Need 集合页 + MOQ 200 + 放宽认证边界 | 已完成 |
+- 2026-12-15 | muse(B) | MOQ 口径用户定：现有平台产品保持 100 不改，新注册/新发文按 200 件/款 | 已记录
