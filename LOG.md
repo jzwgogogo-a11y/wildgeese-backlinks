@@ -61,3 +61,4 @@
 - 2026-12-15 | agy | 跑 Semrush Backlink Gap（4 家对标前 300 域名）并与 backlinks.md（74 平台）及本地外链库去重，新增 23 个零重复高权重靶子清单 outreach/2026-12-15-semrush-targets.md | 已完成
 - 2026-12-15 | muse | Pepagora blocked: homepage human verification loops in both cloud browsers and user takeover; parked, moved to BusyTrade | blocked
 - 2026-12-15 | muse | XOOBAY (ex-BusyTrade): free account + shop under review, 1 product publicly listed with website link, placeholder price USD 0.01 | pending-review
+- 2026-12-15 | muse | TradeBoss: registration form rejects selected China repeatedly, no account created | blocked
