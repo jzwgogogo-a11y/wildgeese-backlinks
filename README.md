@@ -27,16 +27,18 @@
 - **联系人**：蒋子文 `Jiang Ziwen`，`Sales Manager`，出生 `1994-09-11`
 - **公开电话（简介/列表留）**：`+86 18552709488`
 - **注册/短信验证手机号**：`+86 15050511528`（代替旧号 `+86 19701200235`；已注册完的站不改）
-- **规模**：员工 150 人；年营业额 1800 万人民币（约 2508 Lakh INR）
+- **规模**：员工 150 人；工厂面积约 10,000 平方米，拥有自有功能性面料能力；年营业额 1800 万人民币（约 2508 Lakh INR）
 - **主打产品**：高可视反光服、阻燃（FR）高可视工装、反光背心；**MOQ 200 件/款**，价格面议
 - **美国备用地址**：`600 Congress Ave, Suite 1400, Austin, TX 78701, United States`
 - **英国备用地址**：`One Canada Square, Canary Wharf, London, Greater London, E14 5AB, United Kingdom`
 - **公开邮箱**：`info@wildgeeseworkwear.com`；工作时间：每周 7 天 `9:00–18:00`
 
-### 统一公司介绍（2026-12-14 用户定版，一字不改；字数不够从后往前截）
-> Founded in 2008, WILD GEESE specializes in hi-vis and flame-resistant workwear. OEM/ODM customization for distributors and brands, 200pcs per style.
-
-（2026-12-06 旧版已作废，不再使用。）
+### 统一公司介绍（2026-12-15 版：分短版 + 中长版，不编造前提下允许按市场微调防重）
+- **短版（145 字符，用于字数限制严的社交简介/小目录；2026-12-14 定版）**：
+  > Founded in 2008, WILD GEESE specializes in hi-vis and flame-resistant workwear. OEM/ODM customization for distributors and brands, 200pcs per style.
+- **中长版（约 560 字符，用于 B2B 平台和大型商业目录；字数超限时从后往前截）**：
+  > Founded in 2008, WILD GEESE (Suqian Saidebao Technology Co., Ltd.) is a dedicated manufacturer of high-visibility and flame-resistant (FR) workwear in Suqian, China. With our own functional fabric capabilities and an approx. 10,000 sqm factory, we produce FR hi-vis workwear, safety vests, jackets, shirts, hoodies, rainwear, and trousers for global distributors and brands, with OEM/ODM customization from 200 pcs per style. Products are made to EN ISO 20471, EN ISO 11612, ANSI/ISEA 107, EN 343, AS/NZS 1906.4, and CSA Z96, backed by OEKO-TEX Standard 100 and BSCI certification. Website: https://wildgeeseworkwear.com/
+- **防重复微调原则**：公司名、地址、电话、官网必须全网一字不差（NAP 一致）；但简介在不同平台注册时，**在核心事实不变的前提下可微调开头或侧重点**（如欧洲站突出 `EN ISO 20471 / EN ISO 11612`，北美站突出 `ANSI/ISEA 107 / CSA Z96 / NFPA 2112`，油气/中东站突出 `FR coveralls & breathable hi-vis`），避免全网照抄被折叠。（2026-12-06 旧版已作废。）
 
 ---
 
