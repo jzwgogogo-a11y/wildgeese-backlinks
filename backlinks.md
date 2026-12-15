@@ -75,6 +75,7 @@
 | 2026-12-14 | Carrd | 建站平台 | （无） | 否 | 免费 | 卡住 | 账号 sales@mail.wildgeeseworkwear.com 是已有账号（2026-12-11 建站时发现该邮箱已被注册）；2026-12-13 15:14 提交密码重置，重置邮件一直没到 sales@ 邮箱（2026-12-14 08:30 最后确认），未重复重置；登不进去，未建站、无公开链接；等邮件到了、用户点链接设新密码后再登录建站 |
 | 2026-12-14 | Alibaba.com | B2B 平台 | （无） | 否 | 免费 | 免费账号 | 免费账号 sales@，供应商功能全付费，做不了公开公司页；2026-12-14 个人资料页 About us 已填新版公司介绍（免费栏位），无公开链接 |
 | 2026-12-15 | ExportBureau | B2B 平台 | https://www.exportbureau.com/company_report.html?code=195759&name=wild_geese | 是 | 免费 | 已上线 | 2026-12-15 注册时发现已存在：站方显示 WILD GEESE 自 2026-12-01 已注册（此前台账无记录，疑似其他 agent 注册），重复提交被拒（website already exists）；公开页官网链接可点，电话 +86 18552709488，分类 Security（Fireproof/Safety Equipment），公司名只写 WILD GEESE，介绍为旧版、地址为简写；无账号密码，改资料走更新邮件流程（页面有 3 字母验证码，需用户填） |
+| 2026-12-15 | go4WorldBusiness | B2B 平台 | （无，审核中） | 否 | 免费 | 审核中 | 2026-12-15 注册，Junior 免费会员，登录 ID sales_V_4I，邮箱 sales@mail.wildgeeseworkwear.com 已验证；公司介绍新版原文已填，官网已填 Homepage 栏，资料审核中未上线、公开页暂无，字段审核期间锁定（品牌/职位/完整地址/列表电话/年营业额待审核后补）；密码未设：站方只能走重置邮件链接，用户需点 sales@ 邮箱里链接设密码（与安全库一致）后验证登录 |
 
 ## 原"待用户决定"的处理（2026-12-06 用户让 Muse 自己做决定，claude 给出默认做法）
 1. Google Business Profile：中国大陆公司无法开通（2026-12-01 已确认），跳过。Bing Places：用 sales@ 注册微软账号自己去试，不行就跳过。
