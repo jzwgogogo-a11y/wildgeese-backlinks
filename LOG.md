@@ -62,3 +62,4 @@
 - 2026-12-15 | muse | Pepagora blocked: homepage human verification loops in both cloud browsers and user takeover; parked, moved to BusyTrade | blocked
 - 2026-12-15 | muse | XOOBAY (ex-BusyTrade): free account + shop under review, 1 product publicly listed with website link, placeholder price USD 0.01 | pending-review
 - 2026-12-15 | muse | TradeBoss: registration form rejects selected China repeatedly, no account created | blocked
+- 2026-12-15 | muse | Bossgoo: free account + store live, 1 product pending review, website not publicly shown on free plan | pending-review
