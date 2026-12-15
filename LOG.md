@@ -59,3 +59,4 @@
 - 2026-12-15 | muse | Go4WorldBusiness: free supplier account created, profile submitted for review, 1 product under review, membership not live yet | pending-review
 - 2026-12-15 | muse | Go4WorldBusiness duplicate: same account sales_V_4I as B; A completed profile + 1 product on it, duplicate ledger row removed/merged, A stops touching this account
 - 2026-12-15 | agy | 跑 Semrush Backlink Gap（4 家对标前 300 域名）并与 backlinks.md（74 平台）及本地外链库去重，新增 23 个零重复高权重靶子清单 outreach/2026-12-15-semrush-targets.md | 已完成
+- 2026-12-15 | muse | Pepagora blocked: homepage human verification loops in both cloud browsers and user takeover; parked, moved to BusyTrade | blocked
