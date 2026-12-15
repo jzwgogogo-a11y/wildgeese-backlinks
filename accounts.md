@@ -31,5 +31,5 @@
 | Pinterest | https://www.pinterest.com/ | wildgeese0490 | | | 2026-12-08 | 密码 2026-12-08 被 Pinterest 以可疑活动重置过，用户已重设并验证；密码在 Secure Vault |
 | 500px | https://500px.com/ | wildgeeseworkwear | | | 2026-12-09 | 密码在 Secure Vault |
 | Carrd | https://carrd.co/ | sales@mail.wildgeeseworkwear.com | | | 已有账号 | 2026-12-13 提交密码重置，重置邮件还没到 sales@ 邮箱，未建站 |
-| go4WorldBusiness | https://www.go4worldbusiness.com/member/dashboard/ | sales_V_4I（sales@mail.wildgeeseworkwear.com） |  | +86 15050511528 | 2026-12-15 注册，Junior 免费，资料审核中；密码待用户点重置邮件链接设置，密码在 Secure Vault |
+| go4WorldBusiness | https://www.go4worldbusiness.com/member/dashboard/ | sales_V_4I（sales@mail.wildgeeseworkwear.com） |  | +86 15050511528 | 2026-12-15 注册，Junior 免费，资料审核中；密码已设置存 Secure Vault，登录验证成功 |
 | DIYTrade | https://my.diytrade.com | wildgeese（sales@mail.wildgeeseworkwear.com） |  | +86 15050511528 | 2026-12-15 注册，Free Member，密码在 Secure Vault，登录验证成功；子域名 wildgeese.diytrade.com 待营业执照验证后发布 |
