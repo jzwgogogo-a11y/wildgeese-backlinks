@@ -23,13 +23,11 @@
 | P1 | `curlie.org` | 权威人工目录（原 DMOZ） | — | 人工编辑免费提交（Suggest URL） |
 | P2 | `findsaudi.com` / `bluepages.com.sa` | 沙特目录（本地实测免费） | — | 沙特本土免费名录（仅在允许中国出口商注册时提交，不编造沙特地址） |
 
-## 二、第二梯队：高权重行业媒体 / 新品稿 / 榜单（6 个）
+## 二、第二梯队：免费自助发稿 / 行业专栏（4 个）
 
 | 优先级 | 目标站 | 权重 / 依据 | 落地方式 |
 |---|---|---|---|
-| P0 | `prlog.org` | **AS 42** / 月访 39.8 万（`kachunworkwear` ×4） | 免费发布阻燃高可视 EN ISO 11612 新品新闻稿并带官网链接 |
-| P0 | `ISHN` / `OH&S (ohsonline.com)` | 美国顶级安全行业媒体 | 使用 `claude/quality-backlinks-1214` 分支已有新品稿/专栏草稿免费投稿 |
-| P1 | `leelinecustom.com` / `leelinesourcing.com` | **AS 19**（`chinareflective` ×1） | 申请加入“Top 10 反光背心厂家”榜单（免费即上，收费即停） |
+| P0 | `prlog.org` | **AS 42** / 月访 39.8 万（`kachunworkwear` ×4） | 免费自助发布阻燃高可视 EN ISO 11612 新品新闻稿并带官网链接 |
 | P1 | `safetydifferently.com` | **AS 29**（`chinareflective` ×1） | 职业安全垂直站，发专业技术客座稿 |
 | P1 | `articlescad.com` | **AS 24** / 月访 16.2 万（`kachunworkwear` ×1） | 免费 B2B 行业文章投稿 |
 | 观察 | `accio.com` | **AS 54** / 月访 300 万（2/4 竞品命中） | 阿里国际 AI 采购引擎自动抓取收录，无需单独注册 |
