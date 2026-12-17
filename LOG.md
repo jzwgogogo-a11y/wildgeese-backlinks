@@ -70,3 +70,4 @@
 - 2026-12-17 | muse(B) | Global Sources 新版简介复查：公开页已显示新版原文，审核通过 | 已上线
 - 2026-12-17 | muse | DIYTrade: licence Verified, storefront public, product rejected on images, resubmitted with pure product photo | pending-review
 - 2026-12-17 | muse(B) | 台账对账补齐：平台表补 12-15/16 新注册行、发文记录补 WordPress 第60–108篇及 Quora/Medium/Tumblr/图片平台 12-14/15 记录、附 12-14 换简介结果汇总 | 已推送
+- 2026-12-17 | muse | go4WorldBusiness: profile+product live, website public, MOQ 200 edit under editorial review, image locked on Junior plan | live
