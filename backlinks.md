@@ -84,7 +84,7 @@
 | 2026-12-15 | B2BPakistan | B2B 平台 | 无 | 否 | 免费 | 跳过 | 唯一免费入口要求先在官网放 b2bpakistan.com 回链才上线（规则不允许官网放第三方回链）；Premium $150/年；未注册、未付款 |
 | 2026-12-15 | DIYTrade | B2B 平台 | https://wildgeese.diytrade.com | 是（纯文本） | 免费 | 已上线 | 2026-12-15 注册，Free Member，会员 ID wildgeese，邮箱 sales@ 已验证，退出重登验证成功；公司资料已建（新版介绍原文+官网链接行、品牌 WILD GEESE、列表电话 +86 18552709488），Classic 背心 1 款 Pending；2026-12-17 复查：营业执照验证已通过（Verified，宿迁赛得宝科技有限公司，永久有效），店铺 wildgeese.diytrade.com 已公开（模板占位内容未填）；产品 Classic 背心被拒（图片须仅与产品相关），已换官网纯产品图、MOQ 200 重新提交，状态 Pending Approval；官网在店铺 Contact Us 页公开显示（纯文本不可点） |
 | 2026-12-15 | ECPlaza | B2B 平台 | （无） | 否 | 免费 | 卡住 | ecplaza.net 12-15 与 12-17 重试均连接重置打不开（两个云浏览器），免费公开页官网链接显示未核实，未注册、未提交；站点可达后再试，不反复撞 |
-| 2026-12-17 | B2BMap | B2B 平台 | 无（待邮箱验证） | 待核 | 免费 | 审核中 | 免费供应商注册已提交（sales@，密码存安全库，ziwen 点 reCAPTCHA），验证邮件已到 sales@ 待点链接；验证后补资料+1 产品，官网能否公开显示待核 |
+| 2026-12-17 | B2BMap | B2B 平台 | 无（人工审核中） | Web Address 字段+简介内 | 免费 | 审核中 | 免费注册完成（sales@，密码存安全库，登录已验证），资料补全（logo/2019/101-500/中长简介），产品 Classic Hi-Vis Safety Vest MOQ200 Waiting For Approval；Business Listing Pending 人工审核，公开后核官网显示 |
 | 2026-12-15 | Metoree | 工业目录 | （无） | 是 | 免费 | 已提交 | 2026-12-15 核实：基础公司页显示官网链接（中国公司可收，3413 家），但不显示公司介绍；无免费自助厂家注册。用户点 reCAPTCHA 后已提交询价表单，明确申请免费基础厂家收录（官网+介绍）、不接受付费方案，站方称 3 个工作日内回复 sales@，等回复 |
 | 2026-12-15 | Storeboard | 商业目录 | https://www.storeboard.com/suqiansaidebaotechnologycoltd | 是 | 免费 | 已上线 | 2026-12-15 注册发布，账号 sales@，密码在 Secure Vault，退出重登验证成功；官网链接和新版介绍公开显示，电话 +86 18552709488；免费只保证 6 个月（约到 2027-06），$9 永久未付，到期可能被删；城市列表无宿迁，用户决定选淮安，街道地址为真实宿迁地址 |
 
