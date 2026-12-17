@@ -104,14 +104,14 @@
 | 2026-12-15 | ArtStation（Epic Games 注册） | 内容/图片 | 无公开链接 | 否，注册未完成 | 免费（未付费） | hCaptcha 反复弹，注册未完成，用户定先放着，窗口已关 | 账号 sales@mail.wildgeeseworkwear.com，显示名 WILDGEESEWORK，登录已存安全库 |
 | 2026-12-15 | Ucraft | 建站（已有站，非新注册） | https://wild-geese.ucraft.site/ | 报告未写，链接未核实 | 报告未写 | 简介没换成：先登录超时，后重试登录提交后出 reCAPTCHA 图片验证停下；首页和 About 还是旧简介 | 账号 sales@mail.wildgeeseworkwear.com |
 | 2026-12-15 | PRLog（prlog.org） | 新闻稿 | 无公开链接 | 未上线；报告称免费版确认能放可点击链接、有公司资料页 | 免费 | 12-15 卡图片验证码未提交；后账号已建、验证码自动填失败请用户发数字；12-17 核对：账号已建、旧验证码过期，未发稿 | 账号 sales@mail.wildgeeseworkwear.com |
-| 2026-12-15 | B2BMap（b2bmap.com） | B2B 目录 | 无公开链接 | 未核实（注册后才能确认；免费会员样例页没看到 Website 字段） | 免费 | 未注册，卡注册表 reCAPTCHA 等用户点；12-17 核对原窗口已过期关闭，未重复提交 | 拟用 sales@mail.wildgeeseworkwear.com；免费、收中国公司、无回链要求 |
+| 2026-12-15 | B2BMap（b2bmap.com） | B2B 目录 | 无公开链接 | 未核实（注册后才能确认；免费会员样例页没看到 Website 字段） | 免费 | 未提交，注册表已填好停在 reCAPTCHA 等用户点（2026-12-17 A 重开表单，密码已设存安全库） | 账号 sales@mail.wildgeeseworkwear.com；免费、收中国公司、无回链要求 |
 | 2026-12-15 前已提交（12-15 仅提及） | Cybo（cybo.com） | 目录 | 无（报告无链接） | 报告未写 | 报告未写 | 已提交待审，复查未上线（12-15 总指挥原话；12-17 A 仍称已提交待审） | 账号/提交日期报告未写，见存疑 |
 | 2026-12-15 前已提交（12-15 仅提及） | Curlie（curlie.org） | 目录 | 无（报告无链接） | 报告未写 | 报告未写 | 已提交待审，复查未上线（同上） | 账号/提交日期报告未写，见存疑 |
 | 2026-12-15 | SafetyDifferently | 编辑制客座投稿 | 无公开链接 | 未公布，pitch 中已问作者简介能否放官网链接 | 未公布收费 | 无注册/投稿入口；pitch 邮件已发（用户批准）等编辑回复；12-17 核对无回复 | 无账号，联系邮箱 sales@mail.wildgeeseworkwear.com；发 jeff@safetydifferently.com 抄送 chris@safetydifferently.com，主题 "Guest article pitch: When hi-vis compliance fails because the garment is unwearable" |
 | 2026-12-15 | AbiLogic（abilogic.com） | 目录 | 无公开链接 | 否，未注册 | 无免费 listing，最便宜 Express $15.95（另 Express-5 $19.95、Premium $26.95，终身） | 未注册，已停，没提交没付钱 | 无账号 |
 | 2026-12-15 | FindSaudi（findsaudi.com） | 目录 | 无公开链接 | 否，listing 未建（免费版能放官网链接） | 免费 | 账号已建、邮箱已验证，listing 卡沙特 WhatsApp 手机号验证（+9665），跳过 | 账号 sales@mail.wildgeeseworkwear.com，登录已存安全库；没编号码、没提交 listing |
 | 2026-12-15 | BluePages（bluepages.com.sa） | 目录 | 无公开链接 | 否，无官网字段 | 免费表但沙特专用 | 未注册，跳过 | 无账号；只有沙特城市/电话，要沙特商业登记和国家地址文件 |
-| 2026-12-15 | Sitelike（sitelike.org） | 目录 | 无公开链接 | 未核实 | 未核实 | 未注册，首页 Your request was blocked，重试仍拦 | 无账号，没提交没花钱；注 12-17 C 又选 sitelike.org 做新靶子，结果未在本次范围 |
+| 2026-12-17 | SiteLike（sitelike.org） | 目录 | https://www.sitelike.org/similar/wildgeeseworkwear.com/ | 是（经站方 redirect 跳官网） | 免费 | 已上线 | 2026-12-15 首页被拦未注册；2026-12-17 C 免费提交已批准上线，新版简介原文，批准邮件到 sales@；无账号，提交邮箱 sales@mail.wildgeeseworkwear.com，无互链 |
 | 2026-12-15 | LeelineCustom（leelinecustom.com） | 非目录（定制制造商官网） | 无公开链接 | 否，只有客户询价表 | — | 未注册，不适合 | 无账号，没提交 |
 | 2026-12-15 | LeelineSourcing（leelinesourcing.com） | 非目录（采购代理服务站） | 无公开链接 | 否，只有客户询价表 | — | 未注册，不适合 | 无账号，没花钱 |
 | 2026-12-15 | FindOpen（find-open.com） | 目录 | 无公开链接 | 未核实 | 未核实 | 未注册，已放弃：findopen.com 域名在售，find-open.com 注册被 Cloudflare 硬拦截 | 无账号，没提交数据 |
@@ -131,7 +131,7 @@
 | 平台 | 类型（按 README 6.2） | 频率 | 开始日期 | 备注 |
 |---|---|---|---|---|
 | Medium | 文章平台 | 每周 2 篇 | 2026-12-07 | 已发 15 篇（第14篇 2026-12-14、第15篇 2026-12-15）布 |
-| WordPress.com | 文章平台 | 每周 2 篇 | 2026-12-07 | 已发 108 篇（第60–107篇 2026-12-14、第108篇 2026-12-15；第109篇混凝土搅拌车选题按新规作废） |
+| WordPress.com | 文章平台 | 每周 2 篇 | 2026-12-07 | 已发 109 篇（第109篇 2026-12-17 NFPA 摘编；旧搅拌车选题作废） |
 | Tumblr | 文章平台 | 每周 2 篇 | 2026-12-07 | 已发 24 篇（第23篇 2026-12-14、第24篇 2026-12-15） |
 | Quora | 问答平台 | 每周 3 个回答 | 2026-12-07 | 2026-12-13 答 79 个、12-14 答 15 个；装载机那题卡 Cloudflare 人机验证未答，等用户接手点验证 |
 | Pinterest | 图片平台 | 每周 10 张 | 2026-12-08 | 用户 2026-12-08 同意加进清单；新一周 10/10 张已发（2026-12-13） |
@@ -428,6 +428,9 @@
 | 2026-12-15 | Unsplash 1张 | 工厂大门实拍照（报告未写标题） | https://unsplash.com/photos/z3OsznF8qWA | 描述带官网（报告原文，未写具体指向）；位置 Suqian, Jiangsu, China，已发布，编辑推荐审核中 |
 | 2026-12-15 | ArticleSCAD 1篇（附带） | Mesh, Solid or Twill? Choosing the Right Fabric for a Hi Vis Safety Vest | https://articlescad.com/mesh-solid-or-twill-choosing-the-right-fabric-for-a-hi-vis-safety-vest-462607.html | 正文 hi-vis-vests 类目页 + WG-V01 产品页（报告原文）；文末作者框新版简介+官网 |
 | 2026-12-17 | 500px 1张 | Two-Tone Hi Vis Safety Vest with ID Window | https://500px.com/photo/azrKSqaDGvH | 描述带单品页 hi-vis-multi-purpose-two-tone-vest-wg-v01；官网产品图，5 标签，审核中，作品总数 22。Medium 本周（12-14至12-20）已发2篇达周上限，12-17停发，NFPA 2112 CAT 2 官网最新博客留 12-21 同步+Canonical；Unsplash 无确认实拍未传；Archive.org 只查：主页正常、0上传、无限制提示，申诉/重试等用户定；Mastodon 无审核通过邮件，SafetyDifferently pitch 无回复（12-22再查） |
+
+| 2026-12-17 | WordPress.com | NFPA 2112 CAT 2 Explained for Buyers: Two Hazards, Two Tests（第109篇） | https://wildgeese8.wordpress.com/2026/12/17/nfpa-2112-cat-2-explained-for-buyers-two-hazards-two-tests/ | 官网原文 blog + hi-vis-fr-workwear 品类页；439词摘编，本周第2篇周上限满 |
+| 2026-12-17 | Quora | What does the CAT 2 FR rating signify in flame-resistant protective clothing?（回答） | https://www.quora.com/What-does-the-CAT-2-FR-rating-signify-in-flame-resistant-protective-clothing/answer/Ziwen-Jiang-5 | hi-vis-fr-workwear 品类页 + 官网博客原文 Sources |
 
 ## 附：2026-12-14 全平台换新版简介结果汇总（含 12-15 补换）
 
