@@ -78,3 +78,4 @@
 - 2026-12-17 | muse(B) | 合并记账：WordPress #109、SiteLike 上线、Quora CAT2 回答、B2BMap 等验证；500px/Tumblr#25/Pinterest/go4/DIYTrade/ECPlaza 已在台账核对无缺 | 已推送
 - 2026-12-17 | muse | B2BMap: free registration submitted, awaiting email verification link click | pending-verification
 - 2026-12-17 | muse | B2BMap: registration+profile+1 product done, listing pending manual approval | pending-approval
+- 2026-12-17 | muse(B) | B2BMap 已注册提交，Business Listing Pending 人工审核，产品 Waiting For Approval | 审核中

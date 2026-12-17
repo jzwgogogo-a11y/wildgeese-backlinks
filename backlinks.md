@@ -105,7 +105,7 @@
 | 2026-12-15 | ArtStation（Epic Games 注册） | 内容/图片 | 无公开链接 | 否，注册未完成 | 免费（未付费） | hCaptcha 反复弹，注册未完成，用户定先放着，窗口已关 | 账号 sales@mail.wildgeeseworkwear.com，显示名 WILDGEESEWORK，登录已存安全库 |
 | 2026-12-15 | Ucraft | 建站（已有站，非新注册） | https://wild-geese.ucraft.site/ | 报告未写，链接未核实 | 报告未写 | 简介没换成：先登录超时，后重试登录提交后出 reCAPTCHA 图片验证停下；首页和 About 还是旧简介 | 账号 sales@mail.wildgeeseworkwear.com |
 | 2026-12-15 | PRLog（prlog.org） | 新闻稿 | 无公开链接 | 未上线；报告称免费版确认能放可点击链接、有公司资料页 | 免费 | 12-15 卡图片验证码未提交；后账号已建、验证码自动填失败请用户发数字；12-17 核对：账号已建、旧验证码过期，未发稿 | 账号 sales@mail.wildgeeseworkwear.com |
-| 2026-12-15 | B2BMap（b2bmap.com） | B2B 目录 | 无公开链接 | 未核实（注册后才能确认；免费会员样例页没看到 Website 字段） | 免费 | 未提交，注册表已填好停在 reCAPTCHA 等用户点（2026-12-17 A 重开表单，密码已设存安全库） | 账号 sales@mail.wildgeeseworkwear.com；免费、收中国公司、无回链要求 |
+| 2026-12-15 | B2BMap（b2bmap.com） | B2B 目录 | 无公开链接 | 未核实（注册后才能确认；免费会员样例页没看到 Website 字段） | 免费 | 已注册提交，Business Listing Pending 人工审核（约几天），无公开链接 | 账号 sales@mail.wildgeeseworkwear.com，密码在 Secure Vault；资料已补全（logo/成立2019/员工101-500/官网/中长版简介/电话 +86 18552709488）；产品 Classic Hi-Vis Safety Vest MOQ 200、占位价面议，Waiting For Approval；免费、收中国公司、无回链要求 |
 | 2026-12-15 前已提交（12-15 仅提及） | Cybo（cybo.com） | 目录 | 无（报告无链接） | 报告未写 | 报告未写 | 已提交待审，复查未上线（12-15 总指挥原话；12-17 A 仍称已提交待审） | 账号/提交日期报告未写，见存疑 |
 | 2026-12-15 前已提交（12-15 仅提及） | Curlie（curlie.org） | 目录 | 无（报告无链接） | 报告未写 | 报告未写 | 已提交待审，复查未上线（同上） | 账号/提交日期报告未写，见存疑 |
 | 2026-12-15 | SafetyDifferently | 编辑制客座投稿 | 无公开链接 | 未公布，pitch 中已问作者简介能否放官网链接 | 未公布收费 | 无注册/投稿入口；pitch 邮件已发（用户批准）等编辑回复；12-17 核对无回复 | 无账号，联系邮箱 sales@mail.wildgeeseworkwear.com；发 jeff@safetydifferently.com 抄送 chris@safetydifferently.com，主题 "Guest article pitch: When hi-vis compliance fails because the garment is unwearable" |
