@@ -433,7 +433,7 @@
 | 2026-12-17 | WordPress.com | NFPA 2112 CAT 2 Explained for Buyers: Two Hazards, Two Tests（第109篇） | https://wildgeese8.wordpress.com/2026/12/17/nfpa-2112-cat-2-explained-for-buyers-two-hazards-two-tests/ | 官网原文 blog + hi-vis-fr-workwear 品类页；439词摘编，本周第2篇周上限满 |
 | 2026-12-17 | Quora | What does the CAT 2 FR rating signify in flame-resistant protective clothing?（回答） | https://www.quora.com/What-does-the-CAT-2-FR-rating-signify-in-flame-resistant-protective-clothing/answer/Ziwen-Jiang-5 | hi-vis-fr-workwear 品类页 + 官网博客原文 Sources |
 
-| 2026-12-17 | Wix | 建站 | 无公开链接 | 否 | 免费 | 进行中 | 已连接，等用户填密码卡后建站 |
+| 2026-12-17 | Wix | 建站 | https://sales73672.wixsite.com/my-site-2 | 是 | 免费 | 已上线 | 账号 sales@mail.wildgeeseworkwear.com 已连接，免费站已发布，新版简介+官网+联系方式+7品类链接，未付费 |
 
 ## 附：2026-12-14 全平台换新版简介结果汇总（含 12-15 补换）
 
