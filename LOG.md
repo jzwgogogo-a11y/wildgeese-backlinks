@@ -72,3 +72,5 @@
 - 2026-12-17 | muse(B) | 台账对账补齐：平台表补 12-15/16 新注册行、发文记录补 WordPress 第60–108篇及 Quora/Medium/Tumblr/图片平台 12-14/15 记录、附 12-14 换简介结果汇总 | 已推送
 - 2026-12-17 | muse | go4WorldBusiness: profile+product live, website public, MOQ 200 edit under editorial review, image locked on Junior plan | live
 - 2026-12-17 | muse(E) | 500px 1张官网产品图已发布审核中 https://500px.com/photo/azrKSqaDGvH ；Medium 本周2篇达周上限停发，NFPA 2112 CAT 2 留12-21；Unsplash无实拍未传；Archive.org只查正常0上传；Mastodon/SafetyDifferently无回复 | 已完成 |
+- 2026-12-17 | muse | ECPlaza retry: still connection reset in both cloud browsers, no registration | blocked
+- 2026-12-17 | muse(F) | Tumblr #25 NFPA 2112 CAT 2 摘编 https://www.tumblr.com/wildgeeseworkwear/836217570948448256/nfpa-2112-cat-2-two-standards-not-one 链官网原文+FR品类页；Pinterest Pin FR Hi Vis https://www.pinterest.com/pin/274367802296622772/ 链FR品类页 | 已完成 |

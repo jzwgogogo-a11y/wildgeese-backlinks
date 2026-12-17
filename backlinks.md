@@ -513,3 +513,6 @@
 | MacRAE's Blue Book | 12-14 复查：站内搜公司 0 条（仅无关 NJ Wild Geese Control），提交的免费 listing 未上线（可能被拒），按指令跳过，未提交任何东西 |
 | Yelp | 12-14 至 12-15 报告无处理记录 |
 
+
+| 2026-12-17 | Tumblr | NFPA 2112 CAT 2: Two Standards, Not One | https://www.tumblr.com/wildgeeseworkwear/836217570948448256/nfpa-2112-cat-2-two-standards-not-one | 官网原文 blog/nfpa-2112-cat-2-flame-resistant-clothing-guide + 品类页 hi-vis-fr-workwear |
+| 2026-12-17 | Pinterest | FR Hi Vis Workwear for Oil and Gas Crews | https://www.pinterest.com/pin/274367802296622772/ | 品类页 hi-vis-fr-workwear |
