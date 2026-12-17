@@ -80,3 +80,4 @@
 - 2026-12-17 | muse | B2BMap: registration+profile+1 product done, listing pending manual approval | pending-approval
 - 2026-12-17 | muse(B) | B2BMap 已注册提交，Business Listing Pending 人工审核，产品 Waiting For Approval | 审核中
 - 2026-12-17 | muse(B) | Ucraft 新版简介已换发布上线；Flickr 密码无效先放着；Wix 已连接等密码卡建站 | 已记账
+- 2026-12-17 | muse(F) | Ucraft新版简介上线 https://wild-geese.ucraft.site/ ；Wix免费站发布 https://sales73672.wixsite.com/my-site-2 ；Flickr密码无效重置未发，ziwen先放着 | 已完成/放着 |
