@@ -83,7 +83,7 @@
 | 2026-12-15 | Bossgoo | B2B 平台 | https://wildgeese.store.bossgoo.com/ | 否 | 免费 | 审核中 | 免费账号 wildgeese / sales@，密码存安全库，登录已验证；公司资料齐（Manufacturer/Exporter、新版简介原文、2019、101~200 人、宿迁地址、电话 +86 18552709488）；官网填入公司主页字段但免费不公开显示；产品 Classic Hi-Vis Safety Vest 已发布待审核，公开页 https://www.bossgoo.com/product-detail/classic-hi-vis-safety-vest-69104541.html 可打开，MOQ 100，占位价 $0.01 描述写面议；会员站已开通 |
 | 2026-12-15 | B2BPakistan | B2B 平台 | 无 | 否 | 免费 | 跳过 | 唯一免费入口要求先在官网放 b2bpakistan.com 回链才上线（规则不允许官网放第三方回链）；Premium $150/年；未注册、未付款 |
 | 2026-12-15 | DIYTrade | B2B 平台 | https://wildgeese.diytrade.com | 待核 | 免费 | 已上线 | 2026-12-15 注册，Free Member，会员 ID wildgeese，邮箱 sales@ 已验证，退出重登验证成功；公司资料已建（新版介绍原文+官网链接行、品牌 WILD GEESE、列表电话 +86 18552709488），Classic 背心 1 款 Pending；2026-12-17 复查：营业执照验证已通过（Verified，宿迁赛得宝科技有限公司，永久有效），店铺 wildgeese.diytrade.com 已公开（模板占位内容未填）；产品 Classic 背心被拒（图片须仅与产品相关），已换官网纯产品图重新提交审核中；店铺页官网链接是否公开显示待核 |
-| 2026-12-15 | ECPlaza | B2B 平台 | （无） | 否 | 免费 | 卡住 | 2026-12-15 两个云端浏览器都打不开 ecplaza.net（连接被重置），免费公开页官网链接显示未核实，未注册、未提交任何资料；等站点可达再试 |
+| 2026-12-15 | ECPlaza | B2B 平台 | （无） | 否 | 免费 | 卡住 | ecplaza.net 12-15 与 12-17 重试均连接重置打不开（两个云浏览器），免费公开页官网链接显示未核实，未注册、未提交；站点可达后再试，不反复撞 |
 | 2026-12-15 | Metoree | 工业目录 | （无） | 是 | 免费 | 已提交 | 2026-12-15 核实：基础公司页显示官网链接（中国公司可收，3413 家），但不显示公司介绍；无免费自助厂家注册。用户点 reCAPTCHA 后已提交询价表单，明确申请免费基础厂家收录（官网+介绍）、不接受付费方案，站方称 3 个工作日内回复 sales@，等回复 |
 | 2026-12-15 | Storeboard | 商业目录 | https://www.storeboard.com/suqiansaidebaotechnologycoltd | 是 | 免费 | 已上线 | 2026-12-15 注册发布，账号 sales@，密码在 Secure Vault，退出重登验证成功；官网链接和新版介绍公开显示，电话 +86 18552709488；免费只保证 6 个月（约到 2027-06），$9 永久未付，到期可能被删；城市列表无宿迁，用户决定选淮安，街道地址为真实宿迁地址 |
 
