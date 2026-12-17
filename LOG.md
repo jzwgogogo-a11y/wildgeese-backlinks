@@ -69,3 +69,4 @@
 - 2026-12-15 | agy | `README.md` 补充 B2B 中长版公司介绍（约 10,000 平方米工厂 + 自有功能性面料 + 7 大品类 + 认证 + MOQ 200）及不同平台防重复微调原则 | 已完成 |
 - 2026-12-17 | muse(B) | Global Sources 新版简介复查：公开页已显示新版原文，审核通过 | 已上线
 - 2026-12-17 | muse | DIYTrade: licence Verified, storefront public, product rejected on images, resubmitted with pure product photo | pending-review
+- 2026-12-17 | muse(B) | 台账对账补齐：平台表补 12-15/16 新注册行、发文记录补 WordPress 第60–108篇及 Quora/Medium/Tumblr/图片平台 12-14/15 记录、附 12-14 换简介结果汇总 | 已推送
