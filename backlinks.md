@@ -52,7 +52,7 @@
 | 2026-12-08 | Pinterest | 内容平台 | https://www.pinterest.com/wildgeese0490/ | 是 | 免费 | 已上线 | 免费，账号 WILD GEESE（wildgeese0490）；登录已验证（12-08 密码被 Pinterest 以可疑活动重置过，用户已重设并验证通过）；主页官网链接、简介、地址齐全；本周 10 张 Pin 已发满，见发文记录 |
 | 2026-12-09 | Reddit | 问答平台 | https://www.reddit.com/user/wildgeeseworkwear/ | 是 | 免费 | 已上线 | 免费账号 u/wildgeeseworkwear，登录已验证；资料页 Social links 有官网链接；简介 200 字截断（后半段认证、车间被截掉，没改写）；0 帖子，1 karma；只建账号，先不发帖 |
 | 2026-12-09 | Issuu | 内容平台 | https://issuu.com/wildgeeseworkwear | 是 | 免费 Basic | 已上线 | 免费 Basic 账号，登录已验证；主页显示名 WILD GEESE、官网链接、城市 Suqian、中国、公司全称、最新版公司介绍全文；0 刊物，0 粉丝；2026-12-14 产品目录已发布 https://issuu.com/wildgeeseworkwear/docs/wild_geese_hi_vis_workwear_catalogue_reflective_ ，10 页（免费版每份限 10 页），主页现 1 份刊物；设置里没有街道地址、邮编、电话、联系人字段，没地方填；付费 Unlimited 试用已跳过；还没发文档 |
-| 2026-12-09 | Flickr | 内容平台 | https://www.flickr.com/people/205283910@N08/ | 是 | 免费 | 已上线 | 免费账号，邮箱已验证，登录已验证；用户名 WildGeeseWorkwear（WILD GEESE 和 WILDGEESE 都被占），显示名 WILD Geese；About 页 Website 栏有可点官网链接；地点 Suqian, Jiangsu, China、邮箱、最新版公司介绍原文已填；0 粉丝，没发图；用户已同意加进发文清单（每周 10 张） |
+| 2026-12-09 | Flickr | 内容平台 | https://www.flickr.com/people/205283910@N08/ | 是 | 免费 | 已上线 | 免费账号，邮箱已验证，登录已验证；用户名 WildGeeseWorkwear（WILD GEESE 和 WILDGEESE 都被占），显示名 WILD Geese；About 页 Website 栏有可点官网链接；地点 Suqian, Jiangsu, China、邮箱、最新版公司介绍原文已填；0 粉丝；4 张图已上传未核对公开状态；2026-12-17 密码无效、重置邮件未发，用户说先放着 |
 | 2026-12-09 | Crunchbase | 资料站 | https://www.crunchbase.com/organization/suqian-saidebao-technology-co-ltd | 是 | 免费 | 已上线 | 免费账号，邮箱已验证，登录已验证；公司页顶部直接显示可点击的 wildgeeseworkwear.com/；Also Known As WILD GEESE，Active，For-profit，Founded 2008，Suqian, Jiangsu, China，员工 101-250，行业 Manufacturing；电话 +86 18552709488、邮箱 sales@ 都显示；Key People Ziwen Jiang：Sales Manager；介绍原文完整在 About the Company 里，顶部 Description 栏限 140 字符、只从末尾截断；总部地址完整提交了，公开页只显示城市级别；注册时按要求连了已登录的 Google 账号 jswildgeese@gmail.com，只为开启贡献权限；产品名称/价格/MOQ、年营业额、注册手机号、统一信用代码没有对应字段，没编 |
 | 2026-12-09 | 500px | 内容平台 | https://500px.com/p/wildgeeseworkwear | 是 | 免费 | 已上线 | 免费账号，邮箱已验证，登录已验证；用户名 wildgeeseworkwear、国家 China、城市 Suqian；简介原文完整保存（382 字，没截断）；个人网站填了 https://wildgeeseworkwear.com/ 并取消了“仅自己可见”；公开主页能打开，显示 WILD GEESE、Suqian, China、完整简介；网站链接已保存在设置里，公开主页上只显示外部链接图标、没显示网址文字，点进去跳转还没验证；作品 0 张，没发图；用户已同意加进发文清单（每周 10 张） |
 | 2026-12-09 | WLW | B2B 平台 | （无） | 否 | 免费 | 做不了 | 账号 sales@ 已注册过（登录已验证），免费公司资料表必填“Country of company registration”，只给德国、奥地利、瑞士三个选项，没有中国，还要填 VAT 号，只收德奥瑞注册的公司；没选、没提交，没花钱 |
@@ -103,7 +103,7 @@
 | 2026-12-15 | Mastodon（mastodon.social） | 社交资料 | 无公开链接 | 否，批准前填不了资料 | 免费 | 邮箱确认成功，待申请审核；12-17 核对仍无审核通过邮件 | 账号 wildgeeseworkwear / sales@mail.wildgeeseworkwear.com，密码已存安全库；批准后才能补显示名/官网/简介，未发帖 |
 | 2026-12-15 | Archive.org | 文档/资料站 | https://archive.org/details/@wildgeeseworkwear | 否，主页为空，简介提交失败 | 免费 | 账号已建、邮箱已验证、登录通过；被新号风控拦：简介提交 4 次失败、目录 PDF 上传 503 判 spam，0 上传，先放着等申诉或过几天重试 | 账号 sales@mail.wildgeeseworkwear.com / wildgeeseworkwear |
 | 2026-12-15 | ArtStation（Epic Games 注册） | 内容/图片 | 无公开链接 | 否，注册未完成 | 免费（未付费） | hCaptcha 反复弹，注册未完成，用户定先放着，窗口已关 | 账号 sales@mail.wildgeeseworkwear.com，显示名 WILDGEESEWORK，登录已存安全库 |
-| 2026-12-15 | Ucraft | 建站（已有站，非新注册） | https://wild-geese.ucraft.site/ | 报告未写，链接未核实 | 报告未写 | 简介没换成：先登录超时，后重试登录提交后出 reCAPTCHA 图片验证停下；首页和 About 还是旧简介 | 账号 sales@mail.wildgeeseworkwear.com |
+| 2026-12-17 | Ucraft | 建站 | https://wild-geese.ucraft.site/ | 是 | 免费 | 已上线 | 首页+About 新版简介已换，免费发布上线（2026-12-17）；账号 sales@mail.wildgeeseworkwear.com |
 | 2026-12-15 | PRLog（prlog.org） | 新闻稿 | 无公开链接 | 未上线；报告称免费版确认能放可点击链接、有公司资料页 | 免费 | 12-15 卡图片验证码未提交；后账号已建、验证码自动填失败请用户发数字；12-17 核对：账号已建、旧验证码过期，未发稿 | 账号 sales@mail.wildgeeseworkwear.com |
 | 2026-12-15 | B2BMap（b2bmap.com） | B2B 目录 | 无公开链接 | 未核实（注册后才能确认；免费会员样例页没看到 Website 字段） | 免费 | 已注册提交，Business Listing Pending 人工审核（约几天），无公开链接 | 账号 sales@mail.wildgeeseworkwear.com，密码在 Secure Vault；资料已补全（logo/成立2019/员工101-500/官网/中长版简介/电话 +86 18552709488）；产品 Classic Hi-Vis Safety Vest MOQ 200、占位价面议，Waiting For Approval；免费、收中国公司、无回链要求 |
 | 2026-12-15 前已提交（12-15 仅提及） | Cybo（cybo.com） | 目录 | 无（报告无链接） | 报告未写 | 报告未写 | 已提交待审，复查未上线（12-15 总指挥原话；12-17 A 仍称已提交待审） | 账号/提交日期报告未写，见存疑 |
@@ -432,6 +432,8 @@
 
 | 2026-12-17 | WordPress.com | NFPA 2112 CAT 2 Explained for Buyers: Two Hazards, Two Tests（第109篇） | https://wildgeese8.wordpress.com/2026/12/17/nfpa-2112-cat-2-explained-for-buyers-two-hazards-two-tests/ | 官网原文 blog + hi-vis-fr-workwear 品类页；439词摘编，本周第2篇周上限满 |
 | 2026-12-17 | Quora | What does the CAT 2 FR rating signify in flame-resistant protective clothing?（回答） | https://www.quora.com/What-does-the-CAT-2-FR-rating-signify-in-flame-resistant-protective-clothing/answer/Ziwen-Jiang-5 | hi-vis-fr-workwear 品类页 + 官网博客原文 Sources |
+
+| 2026-12-17 | Wix | 建站 | 无公开链接 | 否 | 免费 | 进行中 | 已连接，等用户填密码卡后建站 |
 
 ## 附：2026-12-14 全平台换新版简介结果汇总（含 12-15 补换）
 
