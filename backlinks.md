@@ -427,6 +427,7 @@
 | 2026-12-15 | Pinterest 1 Pin | Hi Vis Softshell Jacket for Outdoor Work | https://www.pinterest.com/pin/274367802296550120/ | 单品页 hi-vis-stretch-softshell-jacket-wg-j01（报告原文 slug）；账号 wildgeese0490，AI 图 |
 | 2026-12-15 | Unsplash 1张 | 工厂大门实拍照（报告未写标题） | https://unsplash.com/photos/z3OsznF8qWA | 描述带官网（报告原文，未写具体指向）；位置 Suqian, Jiangsu, China，已发布，编辑推荐审核中 |
 | 2026-12-15 | ArticleSCAD 1篇（附带） | Mesh, Solid or Twill? Choosing the Right Fabric for a Hi Vis Safety Vest | https://articlescad.com/mesh-solid-or-twill-choosing-the-right-fabric-for-a-hi-vis-safety-vest-462607.html | 正文 hi-vis-vests 类目页 + WG-V01 产品页（报告原文）；文末作者框新版简介+官网 |
+| 2026-12-17 | 500px 1张 | Two-Tone Hi Vis Safety Vest with ID Window | https://500px.com/photo/azrKSqaDGvH | 描述带单品页 hi-vis-multi-purpose-two-tone-vest-wg-v01；官网产品图，5 标签，审核中，作品总数 22。Medium 本周（12-14至12-20）已发2篇达周上限，12-17停发，NFPA 2112 CAT 2 官网最新博客留 12-21 同步+Canonical；Unsplash 无确认实拍未传；Archive.org 只查：主页正常、0上传、无限制提示，申诉/重试等用户定；Mastodon 无审核通过邮件，SafetyDifferently pitch 无回复（12-22再查） |
 
 ## 附：2026-12-14 全平台换新版简介结果汇总（含 12-15 补换）
 
