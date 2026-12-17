@@ -68,3 +68,4 @@
 - 2026-12-15 | muse(B) | MOQ 口径用户定：现有平台产品保持 100 不改，新注册/新发文按 200 件/款 | 已记录
 - 2026-12-15 | agy | `README.md` 补充 B2B 中长版公司介绍（约 10,000 平方米工厂 + 自有功能性面料 + 7 大品类 + 认证 + MOQ 200）及不同平台防重复微调原则 | 已完成 |
 - 2026-12-17 | muse(B) | Global Sources 新版简介复查：公开页已显示新版原文，审核通过 | 已上线
+- 2026-12-17 | muse | DIYTrade: licence Verified, storefront public, product rejected on images, resubmitted with pure product photo | pending-review
