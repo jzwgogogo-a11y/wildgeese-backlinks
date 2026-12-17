@@ -76,3 +76,4 @@
 - 2026-12-17 | muse(F) | Tumblr #25 NFPA 2112 CAT 2 摘编 https://www.tumblr.com/wildgeeseworkwear/836217570948448256/nfpa-2112-cat-2-two-standards-not-one 链官网原文+FR品类页；Pinterest Pin FR Hi Vis https://www.pinterest.com/pin/274367802296622772/ 链FR品类页 | 已完成 |
 - 2026-12-17 | muse(B) | TradeIndia 复查：产品 10627392 仍 Pending，Business Profile 41%，询盘 0，只查未催 | 审核中
 - 2026-12-17 | muse(B) | 合并记账：WordPress #109、SiteLike 上线、Quora CAT2 回答、B2BMap 等验证；500px/Tumblr#25/Pinterest/go4/DIYTrade/ECPlaza 已在台账核对无缺 | 已推送
+- 2026-12-17 | muse | B2BMap: free registration submitted, awaiting email verification link click | pending-verification

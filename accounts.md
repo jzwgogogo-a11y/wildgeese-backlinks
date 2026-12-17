@@ -35,3 +35,4 @@
 | Storeboard | https://www.storeboard.com/sign-in/ | sales@mail.wildgeeseworkwear.com | （密码在 Secure Vault） | +86 15050511528 | 2026-12-15 注册，免费6个月，登录验证成功 |
 | DIYTrade | https://my.diytrade.com | wildgeese（sales@mail.wildgeeseworkwear.com） |  | +86 15050511528 | 2026-12-15 注册，Free Member，密码在 Secure Vault，登录验证成功；子域名 wildgeese.diytrade.com 待营业执照验证后发布 |
 | Bossgoo | https://www.bossgoo.com/ | wildgeese（sales@mail.wildgeeseworkwear.com） |  | +86 15050511528 | 2026-12-15 注册，免费，密码在 Secure Vault，登录验证成功；会员站 wildgeese.store.bossgoo.com 已开通，产品待审核 |
+| B2BMap | https://b2bmap.com/ | sales@mail.wildgeeseworkwear.com |  | +86 15050511528 | 2026-12-17 注册提交，免费，密码在 Secure Vault，待邮箱验证 |
